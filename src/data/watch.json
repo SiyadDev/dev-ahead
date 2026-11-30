@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "entries": [
     {
       "id": "open-weight-models",
       "name": "Ultra-cheap and open-weight models",
       "status": "Repricing the work",
-      "note": "Held. Price snapshot vs 23 November: 205 lab-priced models compared, no cut and no rise on an existing model; 4 new models, 10 removed. Z.ai's GLM-5.4, its first looped transformer, is not yet open-weight: Z.ai plans to release weights after safety hardening, and the model is reachable only through its Coding Plan. Noted, not a stall sign.",
+      "note": "Held. Price snapshot vs 26 November: 205 lab-priced models compared, no cut and no rise on an existing model; 3 new models (third-party hosts only), 2 removed. Prism ML's Ternary Bonsai 2.5 27B (Apache 2.0) fits Qwen3.8-27B into 5.93 GB, with vendor-reported SWE-bench Verified of 75.6. Noted, not a sign.",
       "history": [
         {
           "date": "2026-10-12",
@@ -66,6 +66,12 @@
           "status": "Repricing the work",
           "note": "Held. Price snapshot vs 23 November: 205 lab-priced models compared, no cut and no rise on an existing model; 4 new models, 10 removed. Z.ai's GLM-5.4, its first looped transformer, is not yet open-weight: Z.ai plans to release weights after safety hardening, and the model is reachable only through its Coding Plan. Noted, not a stall sign.",
           "source": "https://simonwillison.net/2026/Nov/23/glm-54/"
+        },
+        {
+          "date": "2026-11-30",
+          "status": "Repricing the work",
+          "note": "Held. Price snapshot vs 26 November: 205 lab-priced models compared, no cut and no rise on an existing model; 3 new models (third-party hosts only), 2 removed. Prism ML's Ternary Bonsai 2.5 27B (Apache 2.0) fits Qwen3.8-27B into 5.93 GB, with vendor-reported SWE-bench Verified of 75.6. Noted, not a sign.",
+          "source": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
         }
       ],
       "register": {
@@ -93,7 +99,7 @@
       "id": "agentic-coding",
       "name": "Agentic coding and orchestration replacing prompt-level help",
       "status": "Hitting the market",
-      "note": "Held. Agent SDK downloads (claude-agent-sdk + codex-sdk) 22.82M for the week to 25 November, flat against 22.84M (25 November repaired from 18 November); the stall sign needs eight falling weeks. The collector last ran on 22 November, so the pull-request share wasn't re-measured. Repricing rule not met.",
+      "note": "Held. Agent SDK downloads (claude-agent-sdk + codex-sdk) 21.09M for the week to 29 November, down 7.9% from 22.89M for the week to 22 November: Thanksgiving week, with 29 November repaired from 22 November. The stall sign needs eight falling weeks. The collector last ran on 22 November (month-to-date share 20.5% against 22.4% for October), so the pull-request share wasn't re-measured. Repricing rule not met.",
       "history": [
         {
           "date": "2026-10-12",
@@ -166,6 +172,12 @@
           "status": "Hitting the market",
           "note": "Held. Agent SDK downloads (claude-agent-sdk + codex-sdk) 22.82M for the week to 25 November, flat against 22.84M (25 November repaired from 18 November); the stall sign needs eight falling weeks. The collector last ran on 22 November, so the pull-request share wasn't re-measured. Repricing rule not met.",
           "source": "https://api.npmjs.org/downloads/range/2026-10-29:2026-11-25/@anthropic-ai/claude-agent-sdk"
+        },
+        {
+          "date": "2026-11-30",
+          "status": "Hitting the market",
+          "note": "Held. Agent SDK downloads (claude-agent-sdk + codex-sdk) 21.09M for the week to 29 November, down 7.9% from 22.89M for the week to 22 November: Thanksgiving week, with 29 November repaired from 22 November. The stall sign needs eight falling weeks. The collector last ran on 22 November (month-to-date share 20.5% against 22.4% for October), so the pull-request share wasn't re-measured. Repricing rule not met.",
+          "source": "https://api.npmjs.org/downloads/range/2026-10-27:2026-11-29/@anthropic-ai/claude-agent-sdk"
         }
       ],
       "register": {
@@ -193,7 +205,7 @@
       "id": "context-engineering",
       "name": "Context engineering displacing prompt engineering",
       "status": "Watching",
-      "note": "Held. Hacker News title stories with 'context engineering': 1 in November to 26 November. Neither sign can be met before January.",
+      "note": "Held. Hacker News title stories with 'context engineering' in November: 2. With October also under 5, the stall sign (fewer than 5 a month for 3 months) is two-thirds met; December decides it.",
       "history": [
         {
           "date": "2026-10-12",
@@ -234,6 +246,12 @@
           "status": "Watching",
           "note": "Held. Hacker News title stories with 'context engineering': 1 in November to 26 November. Neither sign can be met before January.",
           "source": "https://hn.algolia.com/api/v1/search?query=%22context%20engineering%22&tags=story&restrictSearchableAttributes=title&numericFilters=created_at_i%3E1793491200"
+        },
+        {
+          "date": "2026-11-30",
+          "status": "Watching",
+          "note": "Held. Hacker News title stories with 'context engineering' in November: 2. With October also under 5, the stall sign (fewer than 5 a month for 3 months) is two-thirds met; December decides it.",
+          "source": "https://hn.algolia.com/api/v1/search?query=%22context%20engineering%22&tags=story&restrictSearchableAttributes=title&numericFilters=created_at_i%3E1793491200"
         }
       ],
       "register": {
@@ -260,7 +278,7 @@
       "id": "mcp",
       "name": "MCP and tool protocols standardising the integration layer",
       "status": "Hitting the market",
-      "note": "Held. @modelcontextprotocol/sdk + core: 137.0M for the week to 25 November, up 0.9% from 135.75M (25 November repaired from 18 November); one week under the 1% stall line, which needs eight. Claude Code 2.1.332 loads skills from MCP servers (beta). CISA's catalog (2026.11.25) added no MCP server or SDK.",
+      "note": "Held. @modelcontextprotocol/sdk + core: 127.33M for the week to 29 November, down 7.4% from 137.49M for the week to 22 November (Thanksgiving week; 29 November repaired from 22 November); the stall sign needs eight weeks under 1% growth. Claude Code's docs say skills from MCP servers load without a prompt in auto mode and aren't scanned for servers added with claude mcp add. CISA's catalog (2026.11.27) added no MCP server or SDK.",
       "history": [
         {
           "date": "2026-10-15",
@@ -327,6 +345,12 @@
           "status": "Hitting the market",
           "note": "Held. @modelcontextprotocol/sdk + core: 137.0M for the week to 25 November, up 0.9% from 135.75M (25 November repaired from 18 November); one week under the 1% stall line, which needs eight. Claude Code 2.1.332 loads skills from MCP servers (beta). CISA's catalog (2026.11.25) added no MCP server or SDK.",
           "source": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+        },
+        {
+          "date": "2026-11-30",
+          "status": "Hitting the market",
+          "note": "Held. @modelcontextprotocol/sdk + core: 127.33M for the week to 29 November, down 7.4% from 137.49M for the week to 22 November (Thanksgiving week; 29 November repaired from 22 November); the stall sign needs eight weeks under 1% growth. Claude Code's docs say skills from MCP servers load without a prompt in auto mode and aren't scanned for servers added with claude mcp add. CISA's catalog (2026.11.27) added no MCP server or SDK.",
+          "source": "https://code.claude.com/docs/en/mcp"
         }
       ],
       "register": {
@@ -591,7 +615,7 @@
       "id": "ai-native-infra",
       "name": "AI-native infrastructure: sandboxes, computer use, cloud dev environments",
       "status": "Hitting the market",
-      "note": "Held. Sandbox SDK downloads 13.40M for the week to 25 November, down 10.4% from 14.95M, the first fall; the stall sign needs eight. NVD 'sandbox escape' CVEs 23–26 November: 21, of which 20 are Firefox and one a PHP sandbox, none in the four tracked products, so the CVE stall sign is not met.",
+      "note": "Held. Sandbox SDK downloads 11.22M for the week to 29 November, down 21% from 14.22M for the week to 22 November (Thanksgiving week); the stall sign needs eight falling weeks. NVD 'sandbox escape' CVEs 26–30 November: one, in a video game, not in a tracked product. Ambar (arXiv 2611.35212) reports 5.9x more agent sandboxes per server by compressing or tiering idle ones; research evidence only.",
       "history": [
         {
           "date": "2026-10-29",
@@ -646,6 +670,12 @@
           "status": "Hitting the market",
           "note": "Held. Sandbox SDK downloads 13.40M for the week to 25 November, down 10.4% from 14.95M, the first fall; the stall sign needs eight. NVD 'sandbox escape' CVEs 23–26 November: 21, of which 20 are Firefox and one a PHP sandbox, none in the four tracked products, so the CVE stall sign is not met.",
           "source": "https://api.npmjs.org/downloads/range/2026-10-29:2026-11-25/@vercel/sandbox"
+        },
+        {
+          "date": "2026-11-30",
+          "status": "Hitting the market",
+          "note": "Held. Sandbox SDK downloads 11.22M for the week to 29 November, down 21% from 14.22M for the week to 22 November (Thanksgiving week); the stall sign needs eight falling weeks. NVD 'sandbox escape' CVEs 26–30 November: one, in a video game, not in a tracked product. Ambar (arXiv 2611.35212) reports 5.9x more agent sandboxes per server by compressing or tiering idle ones; research evidence only.",
+          "source": "https://arxiv.org/abs/2611.35212"
         }
       ],
       "register": {
@@ -676,7 +706,7 @@
       "id": "autonomous-qa",
       "name": "Autonomous QA and test generation",
       "status": "Accelerating",
-      "note": "FeatureArc shows agents miss defects they introduced in earlier stages about 95% of the time. Re-run tests for old behaviour between agent steps.",
+      "note": "Held. SWE-sweep: given a repository with many concurrent real bugs and no issue text, the best of seven models resolved 4.7% of 4,068 bugs, and discovery rather than repair was the bottleneck. Research evidence only; no GA paid test-generation feature. Evidence for the current rung hasn't been logged since 29 October, so the entry is flagged for review.",
       "history": [
         {
           "date": "2026-10-12",
@@ -695,6 +725,12 @@
           "status": "Accelerating",
           "note": "Held. FeatureArc (Tencent): whole-feature success fell to 28.5% from 62.7% at the first stage, and agents left inherited defects unnoticed about 95% of the time. Research evidence only.",
           "source": "https://arxiv.org/abs/2610.37434"
+        },
+        {
+          "date": "2026-11-30",
+          "status": "Accelerating",
+          "note": "Held. SWE-sweep: given a repository with many concurrent real bugs and no issue text, the best of seven models resolved 4.7% of 4,068 bugs, and discovery rather than repair was the bottleneck. Research evidence only; no GA paid test-generation feature. Evidence for the current rung hasn't been logged since 29 October, so the entry is flagged for review.",
+          "source": "https://arxiv.org/abs/2611.35250"
         }
       ],
       "register": {
@@ -907,7 +943,7 @@
       "id": "agent-supply-chain-security",
       "name": "Agent supply-chain security",
       "status": "Watching",
-      "note": "Held. NVD 'MCP server' CVEs: 98 published 1 October to 26 November (11 from 23 November), on pace for about 157 this quarter against 120 in Q3. CISA's additions to 25 November include no MCP server or SDK, skill or plugin, so the sign is not met.",
+      "note": "Held. MAP (arXiv 2611.35948) found 81.5% of 254 public database MCP servers request more authority than their code uses and 18.1% contain hardcoded credentials. NVD 'MCP server' CVEs: 101 published 1 October to 30 November, on pace for about 150 this quarter against 120 in Q3. CISA's additions to 27 November include no MCP server, skill or plugin, so the moves-up sign is not met; the Accelerating rule is not met.",
       "history": [
         {
           "date": "2026-10-29",
@@ -956,6 +992,12 @@
           "status": "Watching",
           "note": "Held. NVD 'MCP server' CVEs: 98 published 1 October to 26 November (11 from 23 November), on pace for about 157 this quarter against 120 in Q3. CISA's additions to 25 November include no MCP server or SDK, skill or plugin, so the sign is not met.",
           "source": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=MCP%20server&keywordExactMatch&pubStartDate=2026-10-01T00:00:00.000Z&pubEndDate=2026-11-26T23:59:59.000Z&resultsPerPage=1"
+        },
+        {
+          "date": "2026-11-30",
+          "status": "Watching",
+          "note": "Held. MAP (arXiv 2611.35948) found 81.5% of 254 public database MCP servers request more authority than their code uses and 18.1% contain hardcoded credentials. NVD 'MCP server' CVEs: 101 published 1 October to 30 November, on pace for about 150 this quarter against 120 in Q3. CISA's additions to 27 November include no MCP server, skill or plugin, so the moves-up sign is not met; the Accelerating rule is not met.",
+          "source": "https://arxiv.org/abs/2611.35948"
         }
       ],
       "register": {

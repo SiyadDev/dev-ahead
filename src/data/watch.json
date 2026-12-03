@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "entries": [
     {
       "id": "open-weight-models",
       "name": "Ultra-cheap and open-weight models",
       "status": "Repricing the work",
-      "note": "Held, stall sign met. At each lab's own OpenRouter endpoint, Google raised Gemini 4 Argon and Gemini 4 Carbon from $2/$10 to $4/$20 per million tokens and OpenAI raised GPT-5.6 Sol and Sol Pro from $4/$20 to $5/$30, against the 30 November snapshot; no lab cut a price. This meets the stall sign 'Anthropic, OpenAI, Google or DeepSeek raises a list price on OpenRouter'. Held rather than moved down because the old prices survive on new flex endpoints and Amazon's open-weight Ergo launched at $1/$3 the same day; to be revisited next issue. Ergo's licence needs a separate deal above $20M service revenue, so it isn't OSI-open (counts toward the quarterly licence sign, measured at quarter end).",
+      "note": "Held after the 3 December stall sign. Within 48 hours of the Google and OpenAI rises, Recursive's Flint 1.1 (Apache 2.0, about 2.5B active of 39.8B; vendor-reported 76.6% SWE-bench Verified) went free on Vercel AI Gateway, MiniMax M4 (described as open-weight, about 3T total) launched at $0.80/$3.10, and GLM-5.4 reached seven OpenRouter hosts from $0.70/$2.20. The cheap tier kept getting cheaper while the premium standard tier rose.",
       "history": [
         {
           "date": "2026-10-12",
@@ -78,6 +78,12 @@
           "status": "Repricing the work",
           "note": "Held, stall sign met. At each lab's own OpenRouter endpoint, Google raised Gemini 4 Argon and Gemini 4 Carbon from $2/$10 to $4/$20 per million tokens and OpenAI raised GPT-5.6 Sol and Sol Pro from $4/$20 to $5/$30, against the 30 November snapshot; no lab cut a price. This meets the stall sign 'Anthropic, OpenAI, Google or DeepSeek raises a list price on OpenRouter'. Held rather than moved down because the old prices survive on new flex endpoints and Amazon's open-weight Ergo launched at $1/$3 the same day; to be revisited next issue. Ergo's licence needs a separate deal above $20M service revenue, so it isn't OSI-open (counts toward the quarterly licence sign, measured at quarter end).",
           "source": "https://openrouter.ai/api/v1/models"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "Repricing the work",
+          "note": "Held after the 3 December stall sign. Within 48 hours of the Google and OpenAI rises, Recursive's Flint 1.1 (Apache 2.0, about 2.5B active of 39.8B; vendor-reported 76.6% SWE-bench Verified) went free on Vercel AI Gateway, MiniMax M4 (described as open-weight, about 3T total) launched at $0.80/$3.10, and GLM-5.4 reached seven OpenRouter hosts from $0.70/$2.20. The cheap tier kept getting cheaper while the premium standard tier rose.",
+          "source": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free"
         }
       ],
       "register": {
@@ -216,8 +222,8 @@
     {
       "id": "context-engineering",
       "name": "Context engineering displacing prompt engineering",
-      "status": "Watching",
-      "note": "Held. No Hacker News title stories with 'context engineering' from 1 to 3 December; October and November were both under 5, so a December under 5 meets the stall sign.",
+      "status": "Accelerating",
+      "note": "Moved up, Watching → Accelerating. Shell or Screen (arXiv 2612.04217) measured it: giving models the facts of the situation raised average success from 37.5% to 67.9%, while published shell-or-screen rules left it near baseline. Claude Code now treats context management as configuration (harness-audit targets it; the auto-compact window is a /config setting), and a 4M-token model (SubQ Savant 1.4) shipped on Vercel's AI Gateway. Previously held on Hacker News title counts, which measure talk rather than practice.",
       "history": [
         {
           "date": "2026-10-12",
@@ -270,6 +276,12 @@
           "status": "Watching",
           "note": "Held. No Hacker News title stories with 'context engineering' from 1 to 3 December; October and November were both under 5, so a December under 5 meets the stall sign.",
           "source": "https://hn.algolia.com/api/v1/search?query=%22context%20engineering%22&tags=story&restrictSearchableAttributes=title"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "Accelerating",
+          "note": "Moved up, Watching → Accelerating. Shell or Screen (arXiv 2612.04217) measured it: giving models the facts of the situation raised average success from 37.5% to 67.9%, while published shell-or-screen rules left it near baseline. Claude Code now treats context management as configuration (harness-audit targets it; the auto-compact window is a /config setting), and a 4M-token model (SubQ Savant 1.4) shipped on Vercel's AI Gateway. Previously held on Hacker News title counts, which measure talk rather than practice.",
+          "source": "https://arxiv.org/abs/2612.04217"
         }
       ],
       "register": {
@@ -742,7 +754,7 @@
       "id": "autonomous-qa",
       "name": "Autonomous QA and test generation",
       "status": "Accelerating",
-      "note": "Held. SWE-sweep: given a repository with many concurrent real bugs and no issue text, the best of seven models resolved 4.7% of 4,068 bugs, and discovery rather than repair was the bottleneck. Research evidence only; no GA paid test-generation feature. Evidence for the current rung hasn't been logged since 29 October, so the entry is flagged for review.",
+      "note": "Held. A study of 95 defects in 57 agent commits in a deployed system (arXiv 2612.04234) found most fell outside function-level taxonomies (inconsistent sources of truth, incomplete change propagation) and only a minority were caught by automated tests. LegoReview (arXiv 2612.00862) builds verified review tasks from PR histories. Both argue for review over test generation.",
       "history": [
         {
           "date": "2026-10-12",
@@ -767,6 +779,12 @@
           "status": "Accelerating",
           "note": "Held. SWE-sweep: given a repository with many concurrent real bugs and no issue text, the best of seven models resolved 4.7% of 4,068 bugs, and discovery rather than repair was the bottleneck. Research evidence only; no GA paid test-generation feature. Evidence for the current rung hasn't been logged since 29 October, so the entry is flagged for review.",
           "source": "https://arxiv.org/abs/2611.35250"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "Accelerating",
+          "note": "Held. A study of 95 defects in 57 agent commits in a deployed system (arXiv 2612.04234) found most fell outside function-level taxonomies (inconsistent sources of truth, incomplete change propagation) and only a minority were caught by automated tests. LegoReview (arXiv 2612.00862) builds verified review tasks from PR histories. Both argue for review over test generation.",
+          "source": "https://arxiv.org/abs/2612.04234"
         }
       ],
       "register": {
@@ -978,8 +996,8 @@
     {
       "id": "agent-supply-chain-security",
       "name": "Agent supply-chain security",
-      "status": "Watching",
-      "note": "Held. NVD 'MCP server' CVEs published 1 October to 3 December: 125, already above Q3's 120 with four weeks left; 24 came out 30 November to 3 December, seven of them in MCP gateways. Two CVEs in the MCP consent check of AWS's Language Servers and one in claw-code (MCP servers started from project config without a trust decision). CISA's catalog (2026.11.30) added no MCP server, skill or plugin. The rising count measures the target, not the security layer, so the Accelerating rule is not met.",
+      "status": "Accelerating",
+      "note": "Moved up, Watching → Accelerating, re-rated under the restored method on evidence logged 3 December: 125 NVD 'MCP server' CVEs since 1 October (above Q3's 120 with four weeks left), seven of the 30 Nov–3 Dec CVEs in MCP gateways, two consent-check bypasses in AWS Language Servers, and platforms shipping defences (Vercel Egress Firewall for Sandboxes in private beta; Cloudflare Cloud Workload Security adding Google Cloud).",
       "history": [
         {
           "date": "2026-10-29",
@@ -1040,6 +1058,12 @@
           "status": "Watching",
           "note": "Held. NVD 'MCP server' CVEs published 1 October to 3 December: 125, already above Q3's 120 with four weeks left; 24 came out 30 November to 3 December, seven of them in MCP gateways. Two CVEs in the MCP consent check of AWS's Language Servers and one in claw-code (MCP servers started from project config without a trust decision). CISA's catalog (2026.11.30) added no MCP server, skill or plugin. The rising count measures the target, not the security layer, so the Accelerating rule is not met.",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-128115"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "Accelerating",
+          "note": "Moved up, Watching → Accelerating, re-rated under the restored method on evidence logged 3 December: 125 NVD 'MCP server' CVEs since 1 October (above Q3's 120 with four weeks left), seven of the 30 Nov–3 Dec CVEs in MCP gateways, two consent-check bypasses in AWS Language Servers, and platforms shipping defences (Vercel Egress Firewall for Sandboxes in private beta; Cloudflare Cloud Workload Security adding Google Cloud).",
+          "source": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta"
         }
       ],
       "register": {

@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "entries": [
     {
       "id": "open-weight-models",
       "name": "Ultra-cheap and open-weight models",
       "status": "Repricing the work",
-      "note": "Held. Price snapshot vs 26 November: 205 lab-priced models compared, no cut and no rise on an existing model; 3 new models (third-party hosts only), 2 removed. Prism ML's Ternary Bonsai 2.5 27B (Apache 2.0) fits Qwen3.8-27B into 5.93 GB, with vendor-reported SWE-bench Verified of 75.6. Noted, not a sign.",
+      "note": "Held, stall sign met. At each lab's own OpenRouter endpoint, Google raised Gemini 4 Argon and Gemini 4 Carbon from $2/$10 to $4/$20 per million tokens and OpenAI raised GPT-5.6 Sol and Sol Pro from $4/$20 to $5/$30, against the 30 November snapshot; no lab cut a price. This meets the stall sign 'Anthropic, OpenAI, Google or DeepSeek raises a list price on OpenRouter'. Held rather than moved down because the old prices survive on new flex endpoints and Amazon's open-weight Ergo launched at $1/$3 the same day; to be revisited next issue. Ergo's licence needs a separate deal above $20M service revenue, so it isn't OSI-open (counts toward the quarterly licence sign, measured at quarter end).",
       "history": [
         {
           "date": "2026-10-12",
@@ -72,6 +72,12 @@
           "status": "Repricing the work",
           "note": "Held. Price snapshot vs 26 November: 205 lab-priced models compared, no cut and no rise on an existing model; 3 new models (third-party hosts only), 2 removed. Prism ML's Ternary Bonsai 2.5 27B (Apache 2.0) fits Qwen3.8-27B into 5.93 GB, with vendor-reported SWE-bench Verified of 75.6. Noted, not a sign.",
           "source": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "Repricing the work",
+          "note": "Held, stall sign met. At each lab's own OpenRouter endpoint, Google raised Gemini 4 Argon and Gemini 4 Carbon from $2/$10 to $4/$20 per million tokens and OpenAI raised GPT-5.6 Sol and Sol Pro from $4/$20 to $5/$30, against the 30 November snapshot; no lab cut a price. This meets the stall sign 'Anthropic, OpenAI, Google or DeepSeek raises a list price on OpenRouter'. Held rather than moved down because the old prices survive on new flex endpoints and Amazon's open-weight Ergo launched at $1/$3 the same day; to be revisited next issue. Ergo's licence needs a separate deal above $20M service revenue, so it isn't OSI-open (counts toward the quarterly licence sign, measured at quarter end).",
+          "source": "https://openrouter.ai/api/v1/models"
         }
       ],
       "register": {
@@ -99,7 +105,7 @@
       "id": "agentic-coding",
       "name": "Agentic coding and orchestration replacing prompt-level help",
       "status": "Hitting the market",
-      "note": "Held. Agent SDK downloads (claude-agent-sdk + codex-sdk) 21.09M for the week to 29 November, down 7.9% from 22.89M for the week to 22 November: Thanksgiving week, with 29 November repaired from 22 November. The stall sign needs eight falling weeks. The collector last ran on 22 November (month-to-date share 20.5% against 22.4% for October), so the pull-request share wasn't re-measured. Repricing rule not met.",
+      "note": "Held. Agent SDK downloads (claude-agent-sdk + codex-sdk) 21.59M for the week to 2 December, down 4.4% from 22.59M for the week to 25 November (2 December repaired from 25 November): a second falling week; the stall sign needs eight. The collector hasn't run since 22 November, so November's pull-request share wasn't recorded. Repricing rule not met.",
       "history": [
         {
           "date": "2026-10-12",
@@ -178,6 +184,12 @@
           "status": "Hitting the market",
           "note": "Held. Agent SDK downloads (claude-agent-sdk + codex-sdk) 21.09M for the week to 29 November, down 7.9% from 22.89M for the week to 22 November: Thanksgiving week, with 29 November repaired from 22 November. The stall sign needs eight falling weeks. The collector last ran on 22 November (month-to-date share 20.5% against 22.4% for October), so the pull-request share wasn't re-measured. Repricing rule not met.",
           "source": "https://api.npmjs.org/downloads/range/2026-10-27:2026-11-29/@anthropic-ai/claude-agent-sdk"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "Hitting the market",
+          "note": "Held. Agent SDK downloads (claude-agent-sdk + codex-sdk) 21.59M for the week to 2 December, down 4.4% from 22.59M for the week to 25 November (2 December repaired from 25 November): a second falling week; the stall sign needs eight. The collector hasn't run since 22 November, so November's pull-request share wasn't recorded. Repricing rule not met.",
+          "source": "https://api.npmjs.org/downloads/range/2026-11-19:2026-12-02/@anthropic-ai/claude-agent-sdk"
         }
       ],
       "register": {
@@ -205,7 +217,7 @@
       "id": "context-engineering",
       "name": "Context engineering displacing prompt engineering",
       "status": "Watching",
-      "note": "Held. Hacker News title stories with 'context engineering' in November: 2. With October also under 5, the stall sign (fewer than 5 a month for 3 months) is two-thirds met; December decides it.",
+      "note": "Held. No Hacker News title stories with 'context engineering' from 1 to 3 December; October and November were both under 5, so a December under 5 meets the stall sign.",
       "history": [
         {
           "date": "2026-10-12",
@@ -252,6 +264,12 @@
           "status": "Watching",
           "note": "Held. Hacker News title stories with 'context engineering' in November: 2. With October also under 5, the stall sign (fewer than 5 a month for 3 months) is two-thirds met; December decides it.",
           "source": "https://hn.algolia.com/api/v1/search?query=%22context%20engineering%22&tags=story&restrictSearchableAttributes=title&numericFilters=created_at_i%3E1793491200"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "Watching",
+          "note": "Held. No Hacker News title stories with 'context engineering' from 1 to 3 December; October and November were both under 5, so a December under 5 meets the stall sign.",
+          "source": "https://hn.algolia.com/api/v1/search?query=%22context%20engineering%22&tags=story&restrictSearchableAttributes=title"
         }
       ],
       "register": {
@@ -278,7 +296,7 @@
       "id": "mcp",
       "name": "MCP and tool protocols standardising the integration layer",
       "status": "Hitting the market",
-      "note": "Held. @modelcontextprotocol/sdk + core: 127.33M for the week to 29 November, down 7.4% from 137.49M for the week to 22 November (Thanksgiving week; 29 November repaired from 22 November); the stall sign needs eight weeks under 1% growth. Claude Code's docs say skills from MCP servers load without a prompt in auto mode and aren't scanned for servers added with claude mcp add. CISA's catalog (2026.11.27) added no MCP server or SDK.",
+      "note": "Held. @modelcontextprotocol/sdk + core: 131.68M for the week to 2 December, down 2.6% from 135.17M for the week to 25 November (2 December repaired): a second week under 1% growth; the stall sign needs eight. NVD published two CVEs in the MCP consent check of AWS's Language Servers, both from an incomplete earlier fix. CISA's catalog (2026.11.30) added no MCP server or SDK.",
       "history": [
         {
           "date": "2026-10-15",
@@ -351,6 +369,12 @@
           "status": "Hitting the market",
           "note": "Held. @modelcontextprotocol/sdk + core: 127.33M for the week to 29 November, down 7.4% from 137.49M for the week to 22 November (Thanksgiving week; 29 November repaired from 22 November); the stall sign needs eight weeks under 1% growth. Claude Code's docs say skills from MCP servers load without a prompt in auto mode and aren't scanned for servers added with claude mcp add. CISA's catalog (2026.11.27) added no MCP server or SDK.",
           "source": "https://code.claude.com/docs/en/mcp"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "Hitting the market",
+          "note": "Held. @modelcontextprotocol/sdk + core: 131.68M for the week to 2 December, down 2.6% from 135.17M for the week to 25 November (2 December repaired): a second week under 1% growth; the stall sign needs eight. NVD published two CVEs in the MCP consent check of AWS's Language Servers, both from an incomplete earlier fix. CISA's catalog (2026.11.30) added no MCP server or SDK.",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-137931"
         }
       ],
       "register": {
@@ -439,7 +463,7 @@
       "id": "decision-models",
       "name": "Model routing and decision models",
       "status": "Hitting the market",
-      "note": "Held. Microsoft's Decision-1.1 (17 November, better calibrated) and Parallel Decisions (13 November, web-grounded) reached Vercel's gateway, so five vendors now sell decision models; eve 1.0 screens every message with one. GitHub Copilot Fusion routes per task, but the forecast needs OpenAI, Anthropic or Google. Stall sign not met: no lab cut on an existing model. Repricing rule not met.",
+      "note": "Held. The stall sign assumes cheap frontier prices keep falling; this window Google and OpenAI raised standard prices on existing models, which works against the stall. Cloudflare's AI Gateway multi-provider routing (on by default for new gateways from 9 December) routes between providers of one model, not between models, so it doesn't count toward the forecast.",
       "history": [
         {
           "date": "2026-10-12",
@@ -499,6 +523,12 @@
           "status": "Hitting the market",
           "note": "Held. Microsoft's Decision-1.1 (17 November, better calibrated) and Parallel Decisions (13 November, web-grounded) reached Vercel's gateway, so five vendors now sell decision models; eve 1.0 screens every message with one. GitHub Copilot Fusion routes per task, but the forecast needs OpenAI, Anthropic or Google. Stall sign not met: no lab cut on an existing model. Repricing rule not met.",
           "source": "https://vercel.com/changelog/decision-1-1-now-available-on-ai-gateway"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "Hitting the market",
+          "note": "Held. The stall sign assumes cheap frontier prices keep falling; this window Google and OpenAI raised standard prices on existing models, which works against the stall. Cloudflare's AI Gateway multi-provider routing (on by default for new gateways from 9 December) routes between providers of one model, not between models, so it doesn't count toward the forecast.",
+          "source": "https://developers.cloudflare.com/changelog/post/2026-12-02-multi-provider-routing/"
         }
       ],
       "register": {
@@ -615,7 +645,7 @@
       "id": "ai-native-infra",
       "name": "AI-native infrastructure: sandboxes, computer use, cloud dev environments",
       "status": "Hitting the market",
-      "note": "Held. Sandbox SDK downloads 11.22M for the week to 29 November, down 21% from 14.22M for the week to 22 November (Thanksgiving week); the stall sign needs eight falling weeks. NVD 'sandbox escape' CVEs 26–30 November: one, in a video game, not in a tracked product. Ambar (arXiv 2611.35212) reports 5.9x more agent sandboxes per server by compressing or tiering idle ones; research evidence only.",
+      "note": "Held. Sandbox SDK downloads 11.37M for the week to 2 December, down 11% from 12.77M for the week to 25 November: a second falling week; the stall sign needs eight. NVD 'sandbox escape' CVEs 30 November to 3 December: one, in Langflow, not a tracked product. Claude Managed Agents launched in beta on Amazon Bedrock (AWS operates and bills it), and Vercel added sandbox lifecycle webhooks and an egress firewall (private beta).",
       "history": [
         {
           "date": "2026-10-29",
@@ -676,6 +706,12 @@
           "status": "Hitting the market",
           "note": "Held. Sandbox SDK downloads 11.22M for the week to 29 November, down 21% from 14.22M for the week to 22 November (Thanksgiving week); the stall sign needs eight falling weeks. NVD 'sandbox escape' CVEs 26–30 November: one, in a video game, not in a tracked product. Ambar (arXiv 2611.35212) reports 5.9x more agent sandboxes per server by compressing or tiering idle ones; research evidence only.",
           "source": "https://arxiv.org/abs/2611.35212"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "Hitting the market",
+          "note": "Held. Sandbox SDK downloads 11.37M for the week to 2 December, down 11% from 12.77M for the week to 25 November: a second falling week; the stall sign needs eight. NVD 'sandbox escape' CVEs 30 November to 3 December: one, in Langflow, not a tracked product. Claude Managed Agents launched in beta on Amazon Bedrock (AWS operates and bills it), and Vercel added sandbox lifecycle webhooks and an egress firewall (private beta).",
+          "source": "https://platform.claude.com/docs/en/release-notes/overview"
         }
       ],
       "register": {
@@ -943,7 +979,7 @@
       "id": "agent-supply-chain-security",
       "name": "Agent supply-chain security",
       "status": "Watching",
-      "note": "Held. MAP (arXiv 2611.35948) found 81.5% of 254 public database MCP servers request more authority than their code uses and 18.1% contain hardcoded credentials. NVD 'MCP server' CVEs: 101 published 1 October to 30 November, on pace for about 150 this quarter against 120 in Q3. CISA's additions to 27 November include no MCP server, skill or plugin, so the moves-up sign is not met; the Accelerating rule is not met.",
+      "note": "Held. NVD 'MCP server' CVEs published 1 October to 3 December: 125, already above Q3's 120 with four weeks left; 24 came out 30 November to 3 December, seven of them in MCP gateways. Two CVEs in the MCP consent check of AWS's Language Servers and one in claw-code (MCP servers started from project config without a trust decision). CISA's catalog (2026.11.30) added no MCP server, skill or plugin. The rising count measures the target, not the security layer, so the Accelerating rule is not met.",
       "history": [
         {
           "date": "2026-10-29",
@@ -998,6 +1034,12 @@
           "status": "Watching",
           "note": "Held. MAP (arXiv 2611.35948) found 81.5% of 254 public database MCP servers request more authority than their code uses and 18.1% contain hardcoded credentials. NVD 'MCP server' CVEs: 101 published 1 October to 30 November, on pace for about 150 this quarter against 120 in Q3. CISA's additions to 27 November include no MCP server, skill or plugin, so the moves-up sign is not met; the Accelerating rule is not met.",
           "source": "https://arxiv.org/abs/2611.35948"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "Watching",
+          "note": "Held. NVD 'MCP server' CVEs published 1 October to 3 December: 125, already above Q3's 120 with four weeks left; 24 came out 30 November to 3 December, seven of them in MCP gateways. Two CVEs in the MCP consent check of AWS's Language Servers and one in claw-code (MCP servers started from project config without a trust decision). CISA's catalog (2026.11.30) added no MCP server, skill or plugin. The rising count measures the target, not the security layer, so the Accelerating rule is not met.",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-128115"
         }
       ],
       "register": {

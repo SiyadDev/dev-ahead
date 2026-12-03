@@ -25,8 +25,8 @@ const shifts = (n: number) => `${n} ${n === 1 ? 'shift' : 'shifts'}`;
       updated every issue. Last updated <time datetime={watch.updated}>{formatDate(watch.updated)}</time>.
     </p>
     <p>
-      Each shift carries a dated forecast with a probability, and the evidence that would move its rating, decided in
-      advance. Forecasts are marked right or wrong when they come due.
+      A rating moves when an issue cites evidence for it, and each move links that evidence below. Some shifts also
+      carry a dated forecast with a probability, marked right or wrong when it comes due.
     </p>
   </header>
 

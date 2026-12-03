@@ -1,5 +1,7 @@
 # Hypothesis register (draft 2, for approval)
 
+> **Paused on 3 December 2026.** The routine went back to its original method: statuses move on the evidence each issue cites, and a register is optional. This document stays as the record of the 29 October – 3 December method and of the forecasts made under it.
+
 Drafted 29 October 2026 and revised the same day after an independent review. A fresh reviewer that hadn't seen the drafting conversation tested every entry against nine tests. Its findings were applied here, after re-checking each new fact it relied on. Nothing on the site or in the routine uses this yet.
 
 The Disruption Watch board asks one question per entry: how far has this shift got? This register turns each entry into a question the routine can answer the same way every run:

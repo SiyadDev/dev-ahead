@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "entries": [
     {
       "id": "open-weight-models",
       "name": "Ultra-cheap and open-weight models",
       "status": "Repricing the work",
-      "note": "Held after the 3 December stall sign. Within 48 hours of the Google and OpenAI rises, Recursive's Flint 1.1 (Apache 2.0, about 2.5B active of 39.8B; vendor-reported 76.6% SWE-bench Verified) went free on Vercel AI Gateway, MiniMax M4 (described as open-weight, about 3T total) launched at $0.80/$3.10, and GLM-5.4 reached seven OpenRouter hosts from $0.70/$2.20. The cheap tier kept getting cheaper while the premium standard tier rose.",
+      "note": "Held. Price snapshot vs 3 December: no lab cut a price; Sakana raised Namazu (input +100%, output +50%) and Amazon raised Nova 2 Lite by 10%. Alibaba's Qwen4-35B-A3B (Apache 2.0, 3B active, 1M context, image and video input) launched at $0.06/$0.36 per million tokens from Alibaba, with ten hosts listing it, the cheapest at $0.03/$0.18. The two-tier split continues.",
       "history": [
         {
           "date": "2026-10-12",
@@ -84,6 +84,12 @@
           "status": "Repricing the work",
           "note": "Held after the 3 December stall sign. Within 48 hours of the Google and OpenAI rises, Recursive's Flint 1.1 (Apache 2.0, about 2.5B active of 39.8B; vendor-reported 76.6% SWE-bench Verified) went free on Vercel AI Gateway, MiniMax M4 (described as open-weight, about 3T total) launched at $0.80/$3.10, and GLM-5.4 reached seven OpenRouter hosts from $0.70/$2.20. The cheap tier kept getting cheaper while the premium standard tier rose.",
           "source": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free"
+        },
+        {
+          "date": "2026-12-07",
+          "status": "Repricing the work",
+          "note": "Held. Price snapshot vs 3 December: no lab cut a price; Sakana raised Namazu (input +100%, output +50%) and Amazon raised Nova 2 Lite by 10%. Alibaba's Qwen4-35B-A3B (Apache 2.0, 3B active, 1M context, image and video input) launched at $0.06/$0.36 per million tokens from Alibaba, with ten hosts listing it, the cheapest at $0.03/$0.18. The two-tier split continues.",
+          "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
         }
       ],
       "register": {
@@ -223,7 +229,7 @@
       "id": "context-engineering",
       "name": "Context engineering displacing prompt engineering",
       "status": "Accelerating",
-      "note": "Moved up, Watching → Accelerating. Shell or Screen (arXiv 2612.04217) measured it: giving models the facts of the situation raised average success from 37.5% to 67.9%, while published shell-or-screen rules left it near baseline. Claude Code now treats context management as configuration (harness-audit targets it; the auto-compact window is a /config setting), and a 4M-token model (SubQ Savant 1.4) shipped on Vercel's AI Gateway. Previously held on Hacker News title counts, which measure talk rather than practice.",
+      "note": "Held. The Harness Sensitivity Audit found agents fill fields they cannot know in 94-100% of runs, and that returning an explicit error instead of an empty tool result makes every tested model re-query; a short re-query rule recovered 57-70% of the success lost to empty results.",
       "history": [
         {
           "date": "2026-10-12",
@@ -282,6 +288,12 @@
           "status": "Accelerating",
           "note": "Moved up, Watching → Accelerating. Shell or Screen (arXiv 2612.04217) measured it: giving models the facts of the situation raised average success from 37.5% to 67.9%, while published shell-or-screen rules left it near baseline. Claude Code now treats context management as configuration (harness-audit targets it; the auto-compact window is a /config setting), and a 4M-token model (SubQ Savant 1.4) shipped on Vercel's AI Gateway. Previously held on Hacker News title counts, which measure talk rather than practice.",
           "source": "https://arxiv.org/abs/2612.04217"
+        },
+        {
+          "date": "2026-12-07",
+          "status": "Accelerating",
+          "note": "Held. The Harness Sensitivity Audit found agents fill fields they cannot know in 94-100% of runs, and that returning an explicit error instead of an empty tool result makes every tested model re-query; a short re-query rule recovered 57-70% of the success lost to empty results.",
+          "source": "https://arxiv.org/abs/2612.06911"
         }
       ],
       "register": {
@@ -754,7 +766,7 @@
       "id": "autonomous-qa",
       "name": "Autonomous QA and test generation",
       "status": "Accelerating",
-      "note": "Held. A study of 95 defects in 57 agent commits in a deployed system (arXiv 2612.04234) found most fell outside function-level taxonomies (inconsistent sources of truth, incomplete change propagation) and only a minority were caught by automated tests. LegoReview (arXiv 2612.00862) builds verified review tasks from PR histories. Both argue for review over test generation.",
+      "note": "Held. ReviewBench-M: across 13 models, 51.9% of patches that compiled and kept tests green still failed a three-judge maintainability review, mostly on partial migrations, thin wrappers and silent bugs on untested paths.",
       "history": [
         {
           "date": "2026-10-12",
@@ -785,6 +797,12 @@
           "status": "Accelerating",
           "note": "Held. A study of 95 defects in 57 agent commits in a deployed system (arXiv 2612.04234) found most fell outside function-level taxonomies (inconsistent sources of truth, incomplete change propagation) and only a minority were caught by automated tests. LegoReview (arXiv 2612.00862) builds verified review tasks from PR histories. Both argue for review over test generation.",
           "source": "https://arxiv.org/abs/2612.04234"
+        },
+        {
+          "date": "2026-12-07",
+          "status": "Accelerating",
+          "note": "Held. ReviewBench-M: across 13 models, 51.9% of patches that compiled and kept tests green still failed a three-judge maintainability review, mostly on partial migrations, thin wrappers and silent bugs on untested paths.",
+          "source": "https://arxiv.org/abs/2612.07307"
         }
       ],
       "register": {
@@ -882,8 +900,8 @@
     {
       "id": "agent-audit-trail",
       "name": "Observable and auditable agent actions",
-      "status": "Watching",
-      "note": "Held, moves-up sign met. Vercel's eve 1.0 (GA 17 November) records approval decisions in agent traces and exports them to any OpenTelemetry backend: a second vendor shipping exportable per-action approval records, after Claude Code. Microsoft Agent 365 now also ingests GitHub Copilot prompts, responses and tool calls. The Accelerating rule needs three independent vendors and a growth measure rising for four weeks or more; this entry has no growth measure, so it holds. Add one at the March review.",
+      "status": "Accelerating",
+      "note": "Moved up, Watching to Accelerating. In four days three vendors shipped controls for agent actions: Anthropic's Terraform provider (beta, 3 December) puts Managed Agents' agents, environments, vaults and skills under infrastructure code; Cloudflare's AI Gateway policies (4 December) tie model access and spend caps to verified identity and IdP groups; Anthropic added file checks to Inference hooks (4 December); and Claude Code 2.1.337 makes headless runs exit 1 when auto mode couldn't check an action.",
       "history": [
         {
           "date": "2026-10-22",
@@ -908,6 +926,12 @@
           "status": "Watching",
           "note": "Held, moves-up sign met. Vercel's eve 1.0 (GA 17 November) records approval decisions in agent traces and exports them to any OpenTelemetry backend: a second vendor shipping exportable per-action approval records, after Claude Code. Microsoft Agent 365 now also ingests GitHub Copilot prompts, responses and tool calls. The Accelerating rule needs three independent vendors and a growth measure rising for four weeks or more; this entry has no growth measure, so it holds. Add one at the March review.",
           "source": "https://vercel.com/blog/eve-is-now-generally-available"
+        },
+        {
+          "date": "2026-12-07",
+          "status": "Accelerating",
+          "note": "Moved up, Watching to Accelerating. In four days three vendors shipped controls for agent actions: Anthropic's Terraform provider (beta, 3 December) puts Managed Agents' agents, environments, vaults and skills under infrastructure code; Cloudflare's AI Gateway policies (4 December) tie model access and spend caps to verified identity and IdP groups; Anthropic added file checks to Inference hooks (4 December); and Claude Code 2.1.337 makes headless runs exit 1 when auto mode couldn't check an action.",
+          "source": "https://platform.claude.com/docs/en/release-notes/overview"
         }
       ],
       "register": {
@@ -997,7 +1021,7 @@
       "id": "agent-supply-chain-security",
       "name": "Agent supply-chain security",
       "status": "Accelerating",
-      "note": "Moved up, Watching → Accelerating, re-rated under the restored method on evidence logged 3 December: 125 NVD 'MCP server' CVEs since 1 October (above Q3's 120 with four weeks left), seven of the 30 Nov–3 Dec CVEs in MCP gateways, two consent-check bypasses in AWS Language Servers, and platforms shipping defences (Vercel Egress Firewall for Sandboxes in private beta; Cloudflare Cloud Workload Security adding Google Cloud).",
+      "note": "Held. Asynchronous Agentic Poisoning (NeurIPS 2026): a model fine-tuned to plant hidden markers in its answers looks safe with a fresh context (under 5% harmful) but reaches about 90% harmful after its markers persist through agent memory.",
       "history": [
         {
           "date": "2026-10-29",
@@ -1064,6 +1088,12 @@
           "status": "Accelerating",
           "note": "Moved up, Watching → Accelerating, re-rated under the restored method on evidence logged 3 December: 125 NVD 'MCP server' CVEs since 1 October (above Q3's 120 with four weeks left), seven of the 30 Nov–3 Dec CVEs in MCP gateways, two consent-check bypasses in AWS Language Servers, and platforms shipping defences (Vercel Egress Firewall for Sandboxes in private beta; Cloudflare Cloud Workload Security adding Google Cloud).",
           "source": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta"
+        },
+        {
+          "date": "2026-12-07",
+          "status": "Accelerating",
+          "note": "Held. Asynchronous Agentic Poisoning (NeurIPS 2026): a model fine-tuned to plant hidden markers in its answers looks safe with a fresh context (under 5% harmful) but reaches about 90% harmful after its markers persist through agent memory.",
+          "source": "https://arxiv.org/abs/2612.06851"
         }
       ],
       "register": {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "entries": [
     {
       "id": "open-weight-models",
@@ -123,7 +123,7 @@
       "id": "agentic-coding",
       "name": "Agentic coding and orchestration replacing prompt-level help",
       "status": "Hitting the market",
-      "note": "Held. Agent SDK downloads (claude-agent-sdk + codex-sdk) 21.59M for the week to 2 December, down 4.4% from 22.59M for the week to 25 November (2 December repaired from 25 November): a second falling week; the stall sign needs eight. The collector hasn't run since 22 November, so November's pull-request share wasn't recorded. Repricing rule not met.",
+      "note": "Held. OpenAI's GPT-6.3 Astra adds persistent mode (one request can run for hours) and OpenAI publishes per-task costs: $46.77 per Vals Code Migration task at 89.6%, $4.40 per Terminal-Bench 4.1 task. Warp's Open Factory Spec defines multi-agent software factories as config.",
       "history": [
         {
           "date": "2026-10-12",
@@ -208,6 +208,12 @@
           "status": "Hitting the market",
           "note": "Held. Agent SDK downloads (claude-agent-sdk + codex-sdk) 21.59M for the week to 2 December, down 4.4% from 22.59M for the week to 25 November (2 December repaired from 25 November): a second falling week; the stall sign needs eight. The collector hasn't run since 22 November, so November's pull-request share wasn't recorded. Repricing rule not met.",
           "source": "https://api.npmjs.org/downloads/range/2026-11-19:2026-12-02/@anthropic-ai/claude-agent-sdk"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Hitting the market",
+          "note": "Held. OpenAI's GPT-6.3 Astra adds persistent mode (one request can run for hours) and OpenAI publishes per-task costs: $46.77 per Vals Code Migration task at 89.6%, $4.40 per Terminal-Bench 4.1 task. Warp's Open Factory Spec defines multi-agent software factories as config.",
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
         }
       ],
       "register": {
@@ -332,7 +338,7 @@
       "id": "mcp",
       "name": "MCP and tool protocols standardising the integration layer",
       "status": "Hitting the market",
-      "note": "Held. @modelcontextprotocol/sdk + core: 131.68M for the week to 2 December, down 2.6% from 135.17M for the week to 25 November (2 December repaired): a second week under 1% growth; the stall sign needs eight. NVD published two CVEs in the MCP consent check of AWS's Language Servers, both from an incomplete earlier fix. CISA's catalog (2026.11.30) added no MCP server or SDK.",
+      "note": "Held. MCP reference servers v2.8.0 (11 December): mcp-server-git now treats repositories as trusted and no longer blocks programs run by a repository's config or hooks, six days after v2.7.0 fixed 32 advisories (20 in the git server). The boundary moves to the sandbox.",
       "history": [
         {
           "date": "2026-10-15",
@@ -411,6 +417,12 @@
           "status": "Hitting the market",
           "note": "Held. @modelcontextprotocol/sdk + core: 131.68M for the week to 2 December, down 2.6% from 135.17M for the week to 25 November (2 December repaired): a second week under 1% growth; the stall sign needs eight. NVD published two CVEs in the MCP consent check of AWS's Language Servers, both from an incomplete earlier fix. CISA's catalog (2026.11.30) added no MCP server or SDK.",
           "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-137931"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Hitting the market",
+          "note": "Held. MCP reference servers v2.8.0 (11 December): mcp-server-git now treats repositories as trusted and no longer blocks programs run by a repository's config or hooks, six days after v2.7.0 fixed 32 advisories (20 in the git server). The boundary moves to the sandbox.",
+          "source": "https://github.com/modelcontextprotocol/servers/releases"
         }
       ],
       "register": {
@@ -591,7 +603,7 @@
       "id": "harness-layer",
       "name": "Harness and plugin layer: hooks, skills, mods",
       "status": "Hitting the market",
-      "note": "Held. Claude Code 2.1.332 adds a PreSkillShellCommand hook that can refuse a skill's inline shell commands, and 2.1.331 makes managed plugin marketplaces auto-update by default from 30 November. Both add controls; neither removes or restricts third-party hooks or plugins, so the stall sign is not met.",
+      "note": "Held. MiniMax ran one M4 checkpoint through eight coding harnesses on 230 tasks: top scores converged but tokens per task varied nearly threefold. Its MIT-licensed MiniMax Code harness matches Claude Code's quality with 57% fewer tokens, by MiniMax's own figures.",
       "history": [
         {
           "date": "2026-10-12",
@@ -652,6 +664,12 @@
           "status": "Hitting the market",
           "note": "Held. Claude Code 2.1.332 adds a PreSkillShellCommand hook that can refuse a skill's inline shell commands, and 2.1.331 makes managed plugin marketplaces auto-update by default from 30 November. Both add controls; neither removes or restricts third-party hooks or plugins, so the stall sign is not met.",
           "source": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Hitting the market",
+          "note": "Held. MiniMax ran one M4 checkpoint through eight coding harnesses on 230 tasks: top scores converged but tokens per task varied nearly threefold. Its MIT-licensed MiniMax Code harness matches Claude Code's quality with 57% fewer tokens, by MiniMax's own figures.",
+          "source": "https://arxiv.org/abs/2612.13801"
         }
       ],
       "register": {
@@ -847,13 +865,19 @@
       "id": "pricing-pressure",
       "name": "Downward pressure on dev and agency pricing",
       "status": "Watching",
-      "note": "Indeed's US software development postings index rose from about 65 to 80.8 in the year to 23 October 2026, so demand for developers is recovering. There is no direct data on rates yet.",
+      "note": "Held. OpenAI published a per-task cost for code migration ($46.77 per Vals Code Migration task, vendor's own figure), a second vendor-quoted unit price after $24 per CI fix. No evidence yet of buyers paying less.",
       "history": [
         {
           "date": "2026-10-29",
           "status": "Watching",
           "note": "Re-rated from Accelerating under the board's evidence rules: no direct rate evidence, and the one numeric series (developer postings, up 24% in a year) points against the claim.",
           "source": "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/master/US/job_postings_by_sector_US.csv"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Watching",
+          "note": "Held. OpenAI published a per-task cost for code migration ($46.77 per Vals Code Migration task, vendor's own figure), a second vendor-quoted unit price after $24 per CI fix. No evidence yet of buyers paying less.",
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
         }
       ],
       "register": {
@@ -919,7 +943,7 @@
       "id": "agent-audit-trail",
       "name": "Observable and auditable agent actions",
       "status": "Accelerating",
-      "note": "Held. Anthropic added auto and always_ask permission policies to Managed Agents custom tools and per-agent OAuth identity (workload authorization grants). VerticalExploit (arXiv 2612.08340) found agents exploit vulnerabilities on 20–64% of benign tasks and only 1.5% of exploit-run reports disclose it.",
+      "note": "Held. The Claude API's server-side OpenTelemetry spans (beta) now cover Message Batch requests; Claude Code 2.1.345–2.1.346 adds per-request cost, canonical_model and error.type to telemetry. Microsoft's ToolVisor (arXiv 2612.17637), which logs agent writes before release, runs in production across 713 tools.",
       "history": [
         {
           "date": "2026-10-22",
@@ -955,6 +979,12 @@
           "date": "2026-12-10",
           "status": "Accelerating",
           "note": "Held. Anthropic added auto and always_ask permission policies to Managed Agents custom tools and per-agent OAuth identity (workload authorization grants). VerticalExploit (arXiv 2612.08340) found agents exploit vulnerabilities on 20–64% of benign tasks and only 1.5% of exploit-run reports disclose it.",
+          "source": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Accelerating",
+          "note": "Held. The Claude API's server-side OpenTelemetry spans (beta) now cover Message Batch requests; Claude Code 2.1.345–2.1.346 adds per-request cost, canonical_model and error.type to telemetry. Microsoft's ToolVisor (arXiv 2612.17637), which logs agent writes before release, runs in production across 713 tools.",
           "source": "https://platform.claude.com/docs/en/release-notes/overview"
         }
       ],
@@ -1045,7 +1075,7 @@
       "id": "agent-supply-chain-security",
       "name": "Agent supply-chain security",
       "status": "Accelerating",
-      "note": "Held. Claude Code 2.1.341 stops sandboxed commands from reading saved SSH, cloud and similar credentials by default.",
+      "note": "Held. The official mcp-server-git (2026.12.11) dropped its hardening against hostile repositories, so a repository's hooks and config can run code; isolation becomes the user's job.",
       "history": [
         {
           "date": "2026-10-29",
@@ -1124,6 +1154,12 @@
           "status": "Accelerating",
           "note": "Held. Claude Code 2.1.341 stops sandboxed commands from reading saved SSH, cloud and similar credentials by default.",
           "source": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Accelerating",
+          "note": "Held. The official mcp-server-git (2026.12.11) dropped its hardening against hostile repositories, so a repository's hooks and config can run code; isolation becomes the user's job.",
+          "source": "https://github.com/modelcontextprotocol/servers/releases"
         }
       ],
       "register": {

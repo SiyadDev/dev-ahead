@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-17",
   "entries": [
     {
       "id": "open-weight-models",
       "name": "Ultra-cheap and open-weight models",
       "status": "Repricing the work",
-      "note": "Held. Stealth model Tinsel Alpha was named as Meta's Muse Ember 1.1 (hosted only; no licence or parameter count given), free with Zero Data Retention on Vercel AI Gateway until 15 December. The cheapest Qwen4-35B-A3B endpoint on OpenRouter fell to $0.024/$0.144 per million tokens.",
+      "note": "Held. DeepSeek V4.1 Flash 1214 (MIT, 763B parameters, 1M context) reports Terminal-Bench 4.1 at 61.1, up from 39.2, by DeepSeek's own figures, run in the Claude Code harness; OpenRouter lists it at $0.034/$0.46 per million tokens.",
       "history": [
         {
           "date": "2026-10-12",
@@ -96,6 +96,12 @@
           "status": "Repricing the work",
           "note": "Held. Stealth model Tinsel Alpha was named as Meta's Muse Ember 1.1 (hosted only; no licence or parameter count given), free with Zero Data Retention on Vercel AI Gateway until 15 December. The cheapest Qwen4-35B-A3B endpoint on OpenRouter fell to $0.024/$0.144 per million tokens.",
           "source": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "Repricing the work",
+          "note": "Held. DeepSeek V4.1 Flash 1214 (MIT, 763B parameters, 1M context) reports Terminal-Bench 4.1 at 61.1, up from 39.2, by DeepSeek's own figures, run in the Claude Code harness; OpenRouter lists it at $0.034/$0.46 per million tokens.",
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
         }
       ],
       "register": {
@@ -123,7 +129,7 @@
       "id": "agentic-coding",
       "name": "Agentic coding and orchestration replacing prompt-level help",
       "status": "Hitting the market",
-      "note": "Held. OpenAI's GPT-6.3 Astra adds persistent mode (one request can run for hours) and OpenAI publishes per-task costs: $46.77 per Vals Code Migration task at 89.6%, $4.40 per Terminal-Bench 4.1 task. Warp's Open Factory Spec defines multi-agent software factories as config.",
+      "note": "Held. Claude Code 2.1.349 raised the default limit on concurrent subagents from 20 to 64. A multi-agent paper (arXiv 2612.24280) shows adding agents can lower accuracy when they echo shared facts.",
       "history": [
         {
           "date": "2026-10-12",
@@ -214,6 +220,12 @@
           "status": "Hitting the market",
           "note": "Held. OpenAI's GPT-6.3 Astra adds persistent mode (one request can run for hours) and OpenAI publishes per-task costs: $46.77 per Vals Code Migration task at 89.6%, $4.40 per Terminal-Bench 4.1 task. Warp's Open Factory Spec defines multi-agent software factories as config.",
           "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "Hitting the market",
+          "note": "Held. Claude Code 2.1.349 raised the default limit on concurrent subagents from 20 to 64. A multi-agent paper (arXiv 2612.24280) shows adding agents can lower accuracy when they echo shared facts.",
+          "source": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
         }
       ],
       "register": {
@@ -338,7 +350,7 @@
       "id": "mcp",
       "name": "MCP and tool protocols standardising the integration layer",
       "status": "Hitting the market",
-      "note": "Held. MCP reference servers v2.8.0 (11 December): mcp-server-git now treats repositories as trusted and no longer blocks programs run by a repository's config or hooks, six days after v2.7.0 fixed 32 advisories (20 in the git server). The boundary moves to the sandbox.",
+      "note": "Held. Claude Code 2.1.349 can subscribe to MCP server events (opt-in public beta, protocol revision 2026-07-28) and start work when one arrives. A measurement paper (arXiv 2612.25397) found over a quarter of real tool-list changes widen what a name-keyed approval covers.",
       "history": [
         {
           "date": "2026-10-15",
@@ -423,6 +435,12 @@
           "status": "Hitting the market",
           "note": "Held. MCP reference servers v2.8.0 (11 December): mcp-server-git now treats repositories as trusted and no longer blocks programs run by a repository's config or hooks, six days after v2.7.0 fixed 32 advisories (20 in the git server). The boundary moves to the sandbox.",
           "source": "https://github.com/modelcontextprotocol/servers/releases"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "Hitting the market",
+          "note": "Held. Claude Code 2.1.349 can subscribe to MCP server events (opt-in public beta, protocol revision 2026-07-28) and start work when one arrives. A measurement paper (arXiv 2612.25397) found over a quarter of real tool-list changes widen what a name-keyed approval covers.",
+          "source": "https://code.claude.com/docs/en/mcp"
         }
       ],
       "register": {
@@ -454,7 +472,7 @@
       "id": "app-generation",
       "name": "Generated software and UI replacing build work",
       "status": "Hitting the market",
-      "note": "Lovable, Bolt and v0 all sell generally available paid plans up to enterprise tiers, and Figma reports over half its customers above $10k a year use the Figma agent weekly. Whether this replaces build work, rather than adding to it, is still unmeasured.",
+      "note": "Held. Standalone Claude Design closed on 14 December and now lives inside Claude as an artifact type on every plan.",
       "history": [
         {
           "date": "2026-10-19",
@@ -479,6 +497,12 @@
           "status": "Hitting the market",
           "note": "Held. Cursor's Build live apps: a cloud agent scaffolds an app, adds Postgres, puts auth behind Cursor SSO, runs security checks and hosts it, for staff outside engineering. Product evidence; the Repricing rule needs agency or freelancer surveys, none seen.",
           "source": "https://cursor.com/changelog/build-live-apps"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "Hitting the market",
+          "note": "Held. Standalone Claude Design closed on 14 December and now lives inside Claude as an artifact type on every plan.",
+          "source": "https://support.claude.com/en/articles/17440474"
         }
       ],
       "register": {
@@ -511,7 +535,7 @@
       "id": "decision-models",
       "name": "Model routing and decision models",
       "status": "Hitting the market",
-      "note": "Held. The stall sign assumes cheap frontier prices keep falling; this window Google and OpenAI raised standard prices on existing models, which works against the stall. Cloudflare's AI Gateway multi-provider routing (on by default for new gateways from 9 December) routes between providers of one model, not between models, so it doesn't count toward the forecast.",
+      "note": "Held, with a caution: routing gains measured on small evaluations are mostly noise, and none of four text-based routers beat a single static model on 58 held-out tasks (arXiv 2612.26120).",
       "history": [
         {
           "date": "2026-10-12",
@@ -577,6 +601,12 @@
           "status": "Hitting the market",
           "note": "Held. The stall sign assumes cheap frontier prices keep falling; this window Google and OpenAI raised standard prices on existing models, which works against the stall. Cloudflare's AI Gateway multi-provider routing (on by default for new gateways from 9 December) routes between providers of one model, not between models, so it doesn't count toward the forecast.",
           "source": "https://developers.cloudflare.com/changelog/post/2026-12-02-multi-provider-routing/"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "Hitting the market",
+          "note": "Held, with a caution: routing gains measured on small evaluations are mostly noise, and none of four text-based routers beat a single static model on 58 held-out tasks (arXiv 2612.26120).",
+          "source": "https://arxiv.org/abs/2612.26120"
         }
       ],
       "register": {
@@ -603,7 +633,7 @@
       "id": "harness-layer",
       "name": "Harness and plugin layer: hooks, skills, mods",
       "status": "Hitting the market",
-      "note": "Held. MiniMax ran one M4 checkpoint through eight coding harnesses on 230 tasks: top scores converged but tokens per task varied nearly threefold. Its MIT-licensed MiniMax Code harness matches Claude Code's quality with 57% fewer tokens, by MiniMax's own figures.",
+      "note": "Held. Agent Plugins 1.1 adds portable hooks (hooks.json, portable tool profiles) across ChatGPT and Codex, GitHub Copilot, Google Antigravity, Grok Build and Kiro; Claude Code isn't listed. Anthropic's Plugins API left beta on 14 December.",
       "history": [
         {
           "date": "2026-10-12",
@@ -670,6 +700,12 @@
           "status": "Hitting the market",
           "note": "Held. MiniMax ran one M4 checkpoint through eight coding harnesses on 230 tasks: top scores converged but tokens per task varied nearly threefold. Its MIT-licensed MiniMax Code harness matches Claude Code's quality with 57% fewer tokens, by MiniMax's own figures.",
           "source": "https://arxiv.org/abs/2612.13801"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "Hitting the market",
+          "note": "Held. Agent Plugins 1.1 adds portable hooks (hooks.json, portable tool profiles) across ChatGPT and Codex, GitHub Copilot, Google Antigravity, Grok Build and Kiro; Claude Code isn't listed. Anthropic's Plugins API left beta on 14 December.",
+          "source": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents"
         }
       ],
       "register": {
@@ -699,7 +735,7 @@
       "id": "ai-native-infra",
       "name": "AI-native infrastructure: sandboxes, computer use, cloud dev environments",
       "status": "Hitting the market",
-      "note": "Held. Sandbox SDK downloads 11.37M for the week to 2 December, down 11% from 12.77M for the week to 25 November: a second falling week; the stall sign needs eight. NVD 'sandbox escape' CVEs 30 November to 3 December: one, in Langflow, not a tracked product. Claude Managed Agents launched in beta on Amazon Bedrock (AWS operates and bills it), and Vercel added sandbox lifecycle webhooks and an egress firewall (private beta).",
+      "note": "Held. OpenAI's Skydive (14 December) controls macOS by voice or text, with OSWorld 2.1 tasks in about 2 minutes instead of 11 by OpenAI's figures; within 72 hours open-source clones such as freefall exposed computer use as an MCP server.",
       "history": [
         {
           "date": "2026-10-29",
@@ -766,6 +802,12 @@
           "status": "Hitting the market",
           "note": "Held. Sandbox SDK downloads 11.37M for the week to 2 December, down 11% from 12.77M for the week to 25 November: a second falling week; the stall sign needs eight. NVD 'sandbox escape' CVEs 30 November to 3 December: one, in Langflow, not a tracked product. Claude Managed Agents launched in beta on Amazon Bedrock (AWS operates and bills it), and Vercel added sandbox lifecycle webhooks and an egress firewall (private beta).",
           "source": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "Hitting the market",
+          "note": "Held. OpenAI's Skydive (14 December) controls macOS by voice or text, with OSWorld 2.1 tasks in about 2 minutes instead of 11 by OpenAI's figures; within 72 hours open-source clones such as freefall exposed computer use as an MCP server.",
+          "source": "https://openai.com/index/meet-skydive/"
         }
       ],
       "register": {
@@ -796,7 +838,7 @@
       "id": "autonomous-qa",
       "name": "Autonomous QA and test generation",
       "status": "Hitting the market",
-      "note": "Moved up from Accelerating. A production CI system (arXiv 2612.14604) published its results: 280 agent-opened pull requests for failing end-to-end tests, 186 merged, 154 confirmed by later runs, 3.0% recurrence over 100+ further runs, at $3.30 per diagnosis and $20.96 per merged pull request, using a commercial coding agent. A deployed system with unit costs, not a benchmark.",
+      "note": "Held, with a caution: in 74 agent-authored security pull requests, the merged code supported only 15 of 55 fix claims, and none of the 22 'fixed' replies cited a test (arXiv 2612.25697).",
       "history": [
         {
           "date": "2026-10-12",
@@ -839,6 +881,12 @@
           "status": "Hitting the market",
           "note": "Moved up from Accelerating. A production CI system (arXiv 2612.14604) published its results: 280 agent-opened pull requests for failing end-to-end tests, 186 merged, 154 confirmed by later runs, 3.0% recurrence over 100+ further runs, at $3.30 per diagnosis and $20.96 per merged pull request, using a commercial coding agent. A deployed system with unit costs, not a benchmark.",
           "source": "https://arxiv.org/abs/2612.14604"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "Hitting the market",
+          "note": "Held, with a caution: in 74 agent-authored security pull requests, the merged code supported only 15 of 55 fix claims, and none of the 22 'fixed' replies cited a test (arXiv 2612.25697).",
+          "source": "https://arxiv.org/abs/2612.25697"
         }
       ],
       "register": {
@@ -942,8 +990,8 @@
     {
       "id": "agent-audit-trail",
       "name": "Observable and auditable agent actions",
-      "status": "Accelerating",
-      "note": "Held. The Claude API's server-side OpenTelemetry spans (beta) now cover Message Batch requests; Claude Code 2.1.345–2.1.346 adds per-request cost, canonical_model and error.type to telemetry. Microsoft's ToolVisor (arXiv 2612.17637), which logs agent writes before release, runs in production across 713 tools.",
+      "status": "Hitting the market",
+      "note": "Moved up from Accelerating. The Claude API's OpenTelemetry export left beta on 16 December, and the API now emits spans for MCP server calls (15 December), advisor-tool model calls, Managed Agents compaction and the OpenAI-compatible endpoint, with tracing also on Claude via Google Cloud. Claude Code's telemetry now records cost per try and includes stopped and retried requests. A generally available product, not a beta.",
       "history": [
         {
           "date": "2026-10-22",
@@ -986,6 +1034,12 @@
           "status": "Accelerating",
           "note": "Held. The Claude API's server-side OpenTelemetry spans (beta) now cover Message Batch requests; Claude Code 2.1.345–2.1.346 adds per-request cost, canonical_model and error.type to telemetry. Microsoft's ToolVisor (arXiv 2612.17637), which logs agent writes before release, runs in production across 713 tools.",
           "source": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "Hitting the market",
+          "note": "Moved up from Accelerating. The Claude API's OpenTelemetry export left beta on 16 December, and the API now emits spans for MCP server calls (15 December), advisor-tool model calls, Managed Agents compaction and the OpenAI-compatible endpoint, with tracing also on Claude via Google Cloud. Claude Code's telemetry now records cost per try and includes stopped and retried requests. A generally available product, not a beta.",
+          "source": "https://platform.claude.com/docs/en/release-notes/overview"
         }
       ],
       "register": {
@@ -1013,7 +1067,7 @@
       "id": "portable-skills",
       "name": "Portable agent skills (SKILL.md)",
       "status": "Hitting the market",
-      "note": "Held. Claude Code now loads skills from MCP servers (beta), a new distribution path rather than a fork of the format. NVIDIA's SkillEvaluator adds CI quality and security gates for skills, and an audit of SkillsBench (arXiv 2611.33943) found its per-task harm results not significant. No priced-service evidence, no malicious-skill incident.",
+      "note": "Held. Cloudflare's MCP server portals now pass through the MCP Skills extension, so clients find skills from upstream servers through one portal URL.",
       "history": [
         {
           "date": "2026-10-26",
@@ -1044,6 +1098,12 @@
           "status": "Hitting the market",
           "note": "Held. Claude Code now loads skills from MCP servers (beta), a new distribution path rather than a fork of the format. NVIDIA's SkillEvaluator adds CI quality and security gates for skills, and an audit of SkillsBench (arXiv 2611.33943) found its per-task harm results not significant. No priced-service evidence, no malicious-skill incident.",
           "source": "https://arxiv.org/abs/2611.33943"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "Hitting the market",
+          "note": "Held. Cloudflare's MCP server portals now pass through the MCP Skills extension, so clients find skills from upstream servers through one portal URL.",
+          "source": "https://developers.cloudflare.com/changelog/post/2026-12-14-mcp-portals-skills/"
         }
       ],
       "register": {
@@ -1074,8 +1134,8 @@
     {
       "id": "agent-supply-chain-security",
       "name": "Agent supply-chain security",
-      "status": "Accelerating",
-      "note": "Held. The official mcp-server-git (2026.12.11) dropped its hardening against hostile repositories, so a repository's hooks and config can run code; isolation becomes the user's job.",
+      "status": "Hitting the market",
+      "note": "Moved up from Accelerating. In two days three vendors shipped ways to keep credentials out of agent sandboxes: Vercel Sandbox managed GitHub access (16 December, egress firewall adds credentials), Cloudflare federated credential bindings for Workers (16 December), and the Claude API rejecting cross-organisation calls from limited Managed Agents sandboxes (15 December). Research the same week: planted requests in delegated work landed in 171 of 286 runs (arXiv 2612.26127), and over a quarter of real MCP tool changes widened stored approvals (arXiv 2612.25397).",
       "history": [
         {
           "date": "2026-10-29",
@@ -1160,6 +1220,12 @@
           "status": "Accelerating",
           "note": "Held. The official mcp-server-git (2026.12.11) dropped its hardening against hostile repositories, so a repository's hooks and config can run code; isolation becomes the user's job.",
           "source": "https://github.com/modelcontextprotocol/servers/releases"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "Hitting the market",
+          "note": "Moved up from Accelerating. In two days three vendors shipped ways to keep credentials out of agent sandboxes: Vercel Sandbox managed GitHub access (16 December, egress firewall adds credentials), Cloudflare federated credential bindings for Workers (16 December), and the Claude API rejecting cross-organisation calls from limited Managed Agents sandboxes (15 December). Research the same week: planted requests in delegated work landed in 171 of 286 runs (arXiv 2612.26127), and over a quarter of real MCP tool changes widened stored approvals (arXiv 2612.25397).",
+          "source": "https://vercel.com/changelog/vercel-sandbox-adds-managed-github-access-in-public-beta"
         }
       ],
       "register": {

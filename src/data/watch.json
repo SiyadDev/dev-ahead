@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "entries": [
     {
       "id": "open-weight-models",
       "name": "Ultra-cheap and open-weight models",
       "status": "Repricing the work",
-      "note": "Held. DeepSeek V4.1 Flash 1214 (MIT, 763B parameters, 1M context) reports Terminal-Bench 4.1 at 61.1, up from 39.2, by DeepSeek's own figures, run in the Claude Code harness; OpenRouter lists it at $0.034/$0.46 per million tokens.",
+      "note": "Held. Vercel's Token Pass now sells up to $100 a month of featured open-weight model usage (Kimi K3.1 Pro, GLM 5.3 Flash, Ergo 1.0, DeepSeek V4.1 Flash 1214) for $5, with zero data retention and a 20% cap per five-hour window.",
       "history": [
         {
           "date": "2026-10-12",
@@ -102,6 +102,12 @@
           "status": "Repricing the work",
           "note": "Held. DeepSeek V4.1 Flash 1214 (MIT, 763B parameters, 1M context) reports Terminal-Bench 4.1 at 61.1, up from 39.2, by DeepSeek's own figures, run in the Claude Code harness; OpenRouter lists it at $0.034/$0.46 per million tokens.",
           "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "date": "2026-12-21",
+          "status": "Repricing the work",
+          "note": "Held. Vercel's Token Pass now sells up to $100 a month of featured open-weight model usage (Kimi K3.1 Pro, GLM 5.3 Flash, Ergo 1.0, DeepSeek V4.1 Flash 1214) for $5, with zero data retention and a 20% cap per five-hour window.",
+          "source": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"
         }
       ],
       "register": {
@@ -350,7 +356,7 @@
       "id": "mcp",
       "name": "MCP and tool protocols standardising the integration layer",
       "status": "Hitting the market",
-      "note": "Held. Claude Code 2.1.349 can subscribe to MCP server events (opt-in public beta, protocol revision 2026-07-28) and start work when one arrives. A measurement paper (arXiv 2612.25397) found over a quarter of real tool-list changes widen what a name-keyed approval covers.",
+      "note": "Held. Cloudflare MCP server portals now pass Events from authorised upstream servers and support Enterprise-Managed Authorization; the reference Everything server adds Events webhook delivery.",
       "history": [
         {
           "date": "2026-10-15",
@@ -441,6 +447,12 @@
           "status": "Hitting the market",
           "note": "Held. Claude Code 2.1.349 can subscribe to MCP server events (opt-in public beta, protocol revision 2026-07-28) and start work when one arrives. A measurement paper (arXiv 2612.25397) found over a quarter of real tool-list changes widen what a name-keyed approval covers.",
           "source": "https://code.claude.com/docs/en/mcp"
+        },
+        {
+          "date": "2026-12-21",
+          "status": "Hitting the market",
+          "note": "Held. Cloudflare MCP server portals now pass Events from authorised upstream servers and support Enterprise-Managed Authorization; the reference Everything server adds Events webhook delivery.",
+          "source": "https://developers.cloudflare.com/changelog/post/2026-12-18-mcp-portals-events/"
         }
       ],
       "register": {
@@ -633,7 +645,7 @@
       "id": "harness-layer",
       "name": "Harness and plugin layer: hooks, skills, mods",
       "status": "Hitting the market",
-      "note": "Held. Agent Plugins 1.1 adds portable hooks (hooks.json, portable tool profiles) across ChatGPT and Codex, GitHub Copilot, Google Antigravity, Grok Build and Kiro; Claude Code isn't listed. Anthropic's Plugins API left beta on 14 December.",
+      "note": "Held. Replit acquired Cline on 16 December; Cline stays Apache 2.0 but its hosted credits and ClinePass end on 15 January 2027.",
       "history": [
         {
           "date": "2026-10-12",
@@ -706,6 +718,12 @@
           "status": "Hitting the market",
           "note": "Held. Agent Plugins 1.1 adds portable hooks (hooks.json, portable tool profiles) across ChatGPT and Codex, GitHub Copilot, Google Antigravity, Grok Build and Kiro; Claude Code isn't listed. Anthropic's Plugins API left beta on 14 December.",
           "source": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents"
+        },
+        {
+          "date": "2026-12-21",
+          "status": "Hitting the market",
+          "note": "Held. Replit acquired Cline on 16 December; Cline stays Apache 2.0 but its hosted credits and ClinePass end on 15 January 2027.",
+          "source": "https://www.replit.com/news/replit-acquires-cline"
         }
       ],
       "register": {
@@ -735,7 +753,7 @@
       "id": "ai-native-infra",
       "name": "AI-native infrastructure: sandboxes, computer use, cloud dev environments",
       "status": "Hitting the market",
-      "note": "Held. OpenAI's Skydive (14 December) controls macOS by voice or text, with OSWorld 2.1 tasks in about 2 minutes instead of 11 by OpenAI's figures; within 72 hours open-source clones such as freefall exposed computer use as an MCP server.",
+      "note": "Held. NVIDIA's NOCA computer-use framework keeps credentials on the host and completes a task only when each requirement cites a recorded observation; 83.0% mean partial credit on OSWorld 2.1 by NVIDIA's figures. Vercel Sandbox adds native Android 16.",
       "history": [
         {
           "date": "2026-10-29",
@@ -808,6 +826,12 @@
           "status": "Hitting the market",
           "note": "Held. OpenAI's Skydive (14 December) controls macOS by voice or text, with OSWorld 2.1 tasks in about 2 minutes instead of 11 by OpenAI's figures; within 72 hours open-source clones such as freefall exposed computer use as an MCP server.",
           "source": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "date": "2026-12-21",
+          "status": "Hitting the market",
+          "note": "Held. NVIDIA's NOCA computer-use framework keeps credentials on the host and completes a task only when each requirement cites a recorded observation; 83.0% mean partial credit on OSWorld 2.1 by NVIDIA's figures. Vercel Sandbox adds native Android 16.",
+          "source": "https://arxiv.org/abs/2612.29645"
         }
       ],
       "register": {
@@ -838,7 +862,7 @@
       "id": "autonomous-qa",
       "name": "Autonomous QA and test generation",
       "status": "Hitting the market",
-      "note": "Held, with a caution: in 74 agent-authored security pull requests, the merged code supported only 15 of 55 fix claims, and none of the 22 'fixed' replies cited a test (arXiv 2612.25697).",
+      "note": "Held. Vercel Sandbox runs Android 16 natively on arm64 with adb included, so an agent can install an app, tap through it and take screenshots in a cloud sandbox.",
       "history": [
         {
           "date": "2026-10-12",
@@ -887,6 +911,12 @@
           "status": "Hitting the market",
           "note": "Held, with a caution: in 74 agent-authored security pull requests, the merged code supported only 15 of 55 fix claims, and none of the 22 'fixed' replies cited a test (arXiv 2612.25697).",
           "source": "https://arxiv.org/abs/2612.25697"
+        },
+        {
+          "date": "2026-12-21",
+          "status": "Hitting the market",
+          "note": "Held. Vercel Sandbox runs Android 16 natively on arm64 with adb included, so an agent can install an app, tap through it and take screenshots in a cloud sandbox.",
+          "source": "https://vercel.com/changelog/run-android-in-vercel-sandbox"
         }
       ],
       "register": {
@@ -1135,7 +1165,7 @@
       "id": "agent-supply-chain-security",
       "name": "Agent supply-chain security",
       "status": "Hitting the market",
-      "note": "Moved up from Accelerating. In two days three vendors shipped ways to keep credentials out of agent sandboxes: Vercel Sandbox managed GitHub access (16 December, egress firewall adds credentials), Cloudflare federated credential bindings for Workers (16 December), and the Claude API rejecting cross-organisation calls from limited Managed Agents sandboxes (15 December). Research the same week: planted requests in delegated work landed in 171 of 286 runs (arXiv 2612.26127), and over a quarter of real MCP tool changes widened stored approvals (arXiv 2612.25397).",
+      "note": "Held. A paper names the write-then-execute join: files a confined agent writes (build scripts, hooks, generated modules) run later under the developer's authority; confining the developer's consuming commands kept a developer-only secret out of reach. Separately, 241 hallucinated package names were registered on PyPI after the model releases that produced them (arXiv 2612.29676).",
       "history": [
         {
           "date": "2026-10-29",
@@ -1226,6 +1256,12 @@
           "status": "Hitting the market",
           "note": "Moved up from Accelerating. In two days three vendors shipped ways to keep credentials out of agent sandboxes: Vercel Sandbox managed GitHub access (16 December, egress firewall adds credentials), Cloudflare federated credential bindings for Workers (16 December), and the Claude API rejecting cross-organisation calls from limited Managed Agents sandboxes (15 December). Research the same week: planted requests in delegated work landed in 171 of 286 runs (arXiv 2612.26127), and over a quarter of real MCP tool changes widened stored approvals (arXiv 2612.25397).",
           "source": "https://vercel.com/changelog/vercel-sandbox-adds-managed-github-access-in-public-beta"
+        },
+        {
+          "date": "2026-12-21",
+          "status": "Hitting the market",
+          "note": "Held. A paper names the write-then-execute join: files a confined agent writes (build scripts, hooks, generated modules) run later under the developer's authority; confining the developer's consuming commands kept a developer-only secret out of reach. Separately, 241 hallucinated package names were registered on PyPI after the model releases that produced them (arXiv 2612.29676).",
+          "source": "https://arxiv.org/abs/2612.30297"
         }
       ],
       "register": {
@@ -1250,6 +1286,20 @@
         "measuredBy": "NVD (with an API key) and CISA, collected daily.",
         "reviewBy": "2027-01-31"
       }
+    },
+    {
+      "id": "lab-safeguard-gating",
+      "name": "Lab safeguards deciding which model answers",
+      "status": "Accelerating",
+      "note": "New entry. Anthropic will block LLM pretraining research (data, tokenizers, architectures, optimizers, scaling) starting with its next Opus model, with automatic fallback to an earlier model in its apps and opt-in fallback on the API. This follows Claude Code routing cryptanalysis to the previous model generation and OpenAI warning that GPT-6.3 Astra's cyber safeguards may over-block.",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "status": "Accelerating",
+          "note": "New entry. Anthropic will block LLM pretraining research (data, tokenizers, architectures, optimizers, scaling) starting with its next Opus model, with automatic fallback to an earlier model in its apps and opt-in fallback on the API. This follows Claude Code routing cryptanalysis to the previous model generation and OpenAI warning that GPT-6.3 Astra's cyber safeguards may over-block. Not Hitting the market until the broadest block ships with that model.",
+          "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "entries": [
     {
       "id": "open-weight-models",
@@ -135,7 +135,7 @@
       "id": "agentic-coding",
       "name": "Agentic coding and orchestration replacing prompt-level help",
       "status": "Hitting the market",
-      "note": "Held. Claude Code 2.1.349 raised the default limit on concurrent subagents from 20 to 64. A multi-agent paper (arXiv 2612.24280) shows adding agents can lower accuracy when they echo shared facts.",
+      "note": "Held. Microsoft Research's Self-Managing Agent Teams (arXiv 2612.34628) report teams with no orchestrator beating orchestrator-led and fixed-size teams at no greater cost, including 8.9 points over 32-agent teams at 43% lower cost on ProgramBench (authors' figures).",
       "history": [
         {
           "date": "2026-10-12",
@@ -232,6 +232,12 @@
           "status": "Hitting the market",
           "note": "Held. Claude Code 2.1.349 raised the default limit on concurrent subagents from 20 to 64. A multi-agent paper (arXiv 2612.24280) shows adding agents can lower accuracy when they echo shared facts.",
           "source": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+        },
+        {
+          "date": "2026-12-24",
+          "status": "Hitting the market",
+          "note": "Held. Microsoft Research's Self-Managing Agent Teams (arXiv 2612.34628) report teams with no orchestrator beating orchestrator-led and fixed-size teams at no greater cost, including 8.9 points over 32-agent teams at 43% lower cost on ProgramBench (authors' figures).",
+          "source": "https://arxiv.org/abs/2612.34628"
         }
       ],
       "register": {
@@ -258,8 +264,8 @@
     {
       "id": "context-engineering",
       "name": "Context engineering displacing prompt engineering",
-      "status": "Accelerating",
-      "note": "Held. Nanolize (NVIDIA, arXiv 2612.10354) rewrote repositories behind frozen behaviour checks, cutting code tokens by 45–59% and downstream agent tokens by 36.5% on Detectron2. DejaVuBench (arXiv 2612.10884) found agent memory unreliable over 6–35M-token task streams.",
+      "status": "Hitting the market",
+      "note": "Moved up, Accelerating → Hitting the market. On Opus 5.6 and Sonnet 5.6 the API rejects requests that change the system prompt, tools or earlier messages once thinking blocks are sent back, so context must be built as an append-only log. Vercel's MCP Observability now charts response size per tool.",
       "history": [
         {
           "date": "2026-10-12",
@@ -330,6 +336,12 @@
           "status": "Accelerating",
           "note": "Held. Nanolize (NVIDIA, arXiv 2612.10354) rewrote repositories behind frozen behaviour checks, cutting code tokens by 45–59% and downstream agent tokens by 36.5% on Detectron2. DejaVuBench (arXiv 2612.10884) found agent memory unreliable over 6–35M-token task streams.",
           "source": "https://arxiv.org/abs/2612.10354"
+        },
+        {
+          "date": "2026-12-24",
+          "status": "Hitting the market",
+          "note": "Moved up, Accelerating → Hitting the market. On Opus 5.6 and Sonnet 5.6 the API rejects requests that change the system prompt, tools or earlier messages once thinking blocks are sent back, so context must be built as an append-only log. Vercel's MCP Observability now charts response size per tool.",
+          "source": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide"
         }
       ],
       "register": {
@@ -484,7 +496,7 @@
       "id": "app-generation",
       "name": "Generated software and UI replacing build work",
       "status": "Hitting the market",
-      "note": "Held. Standalone Claude Design closed on 14 December and now lives inside Claude as an artifact type on every plan.",
+      "note": "Held, evidence both ways. Cinetic, a coding-agent skill for motion design and launch films, gained about 9,200 stars in a week; ProgramBench Pro (arXiv 2612.33947) found the best model scores 69.1 at rebuilding complete applications from black-box access.",
       "history": [
         {
           "date": "2026-10-19",
@@ -515,6 +527,12 @@
           "status": "Hitting the market",
           "note": "Held. Standalone Claude Design closed on 14 December and now lives inside Claude as an artifact type on every plan.",
           "source": "https://support.claude.com/en/articles/17440474"
+        },
+        {
+          "date": "2026-12-24",
+          "status": "Hitting the market",
+          "note": "Held, evidence both ways. Cinetic, a coding-agent skill for motion design and launch films, gained about 9,200 stars in a week; ProgramBench Pro (arXiv 2612.33947) found the best model scores 69.1 at rebuilding complete applications from black-box access.",
+          "source": "https://arxiv.org/abs/2612.33947"
         }
       ],
       "register": {
@@ -645,7 +663,7 @@
       "id": "harness-layer",
       "name": "Harness and plugin layer: hooks, skills, mods",
       "status": "Hitting the market",
-      "note": "Held. Replit acquired Cline on 16 December; Cline stays Apache 2.0 but its hosted credits and ClinePass end on 15 January 2027.",
+      "note": "Held. OpenAI's openai/plugins repository uses a Codex plugin layout (.codex-plugin/plugin.json with skills, .mcp.json, agents, commands, hooks.json) that closely matches Claude Code's.",
       "history": [
         {
           "date": "2026-10-12",
@@ -724,6 +742,12 @@
           "status": "Hitting the market",
           "note": "Held. Replit acquired Cline on 16 December; Cline stays Apache 2.0 but its hosted credits and ClinePass end on 15 January 2027.",
           "source": "https://www.replit.com/news/replit-acquires-cline"
+        },
+        {
+          "date": "2026-12-24",
+          "status": "Hitting the market",
+          "note": "Held. OpenAI's openai/plugins repository uses a Codex plugin layout (.codex-plugin/plugin.json with skills, .mcp.json, agents, commands, hooks.json) that closely matches Claude Code's.",
+          "source": "https://github.com/openai/plugins"
         }
       ],
       "register": {
@@ -753,7 +777,7 @@
       "id": "ai-native-infra",
       "name": "AI-native infrastructure: sandboxes, computer use, cloud dev environments",
       "status": "Hitting the market",
-      "note": "Held. NVIDIA's NOCA computer-use framework keeps credentials on the host and completes a task only when each requirement cites a recorded observation; 83.0% mean partial credit on OSWorld 2.1 by NVIDIA's figures. Vercel Sandbox adds native Android 16.",
+      "note": "Held. Vercel Drives can now be read and written without a sandbox, so agent inputs and outputs persist separately from disposable compute; Daemons now run in staging and QA environments.",
       "history": [
         {
           "date": "2026-10-29",
@@ -832,6 +856,12 @@
           "status": "Hitting the market",
           "note": "Held. NVIDIA's NOCA computer-use framework keeps credentials on the host and completes a task only when each requirement cites a recorded observation; 83.0% mean partial credit on OSWorld 2.1 by NVIDIA's figures. Vercel Sandbox adds native Android 16.",
           "source": "https://arxiv.org/abs/2612.29645"
+        },
+        {
+          "date": "2026-12-24",
+          "status": "Hitting the market",
+          "note": "Held. Vercel Drives can now be read and written without a sandbox, so agent inputs and outputs persist separately from disposable compute; Daemons now run in staging and QA environments.",
+          "source": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox"
         }
       ],
       "register": {
@@ -1290,14 +1320,20 @@
     {
       "id": "lab-safeguard-gating",
       "name": "Lab safeguards deciding which model answers",
-      "status": "Accelerating",
-      "note": "New entry. Anthropic will block LLM pretraining research (data, tokenizers, architectures, optimizers, scaling) starting with its next Opus model, with automatic fallback to an earlier model in its apps and opt-in fallback on the API. This follows Claude Code routing cryptanalysis to the previous model generation and OpenAI warning that GPT-6.3 Astra's cyber safeguards may over-block.",
+      "status": "Hitting the market",
+      "note": "Moved up, Accelerating → Hitting the market. Opus 5.6 shipped on 21 December with a live classifier that reroutes LLM pretraining work to Opus 5.5; cryptography and number theory go to the 5.5 models and blocked bio requests to Opus 5. The API documents refusal categories (bio, frontier_llm, cryptanalysis, cyber) and permitted fallback models.",
       "history": [
         {
           "date": "2026-12-21",
           "status": "Accelerating",
           "note": "New entry. Anthropic will block LLM pretraining research (data, tokenizers, architectures, optimizers, scaling) starting with its next Opus model, with automatic fallback to an earlier model in its apps and opt-in fallback on the API. This follows Claude Code routing cryptanalysis to the previous model generation and OpenAI warning that GPT-6.3 Astra's cyber safeguards may over-block. Not Hitting the market until the broadest block ships with that model.",
           "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "date": "2026-12-24",
+          "status": "Hitting the market",
+          "note": "Moved up, Accelerating → Hitting the market. Opus 5.6 shipped on 21 December with a live classifier that reroutes LLM pretraining work to Opus 5.5; cryptography and number theory go to the 5.5 models and blocked bio requests to Opus 5. The API documents refusal categories (bio, frontier_llm, cryptanalysis, cyber) and permitted fallback models.",
+          "source": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide"
         }
       ]
     }

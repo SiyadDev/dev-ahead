@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "entries": [
     {
       "id": "open-weight-models",
       "name": "Ultra-cheap and open-weight models",
       "status": "Repricing the work",
-      "note": "Held. Vercel's Token Pass now sells up to $100 a month of featured open-weight model usage (Kimi K3.1 Pro, GLM 5.3 Flash, Ergo 1.0, DeepSeek V4.1 Flash 1214) for $5, with zero data retention and a 20% cap per five-hour window.",
+      "note": "Held. Z.ai published GLM-5.4's weights on Hugging Face under an MIT-style licence that requires a Z.ai security review only for model-as-a-service companies with over $1 billion in revenue; it also joined Vercel's $5 Token Pass. Kimi K3.2 Flash reached the API through Vercel AI Gateway; its open weights are promised but unconfirmed.",
       "history": [
         {
           "date": "2026-10-12",
@@ -108,6 +108,12 @@
           "status": "Repricing the work",
           "note": "Held. Vercel's Token Pass now sells up to $100 a month of featured open-weight model usage (Kimi K3.1 Pro, GLM 5.3 Flash, Ergo 1.0, DeepSeek V4.1 Flash 1214) for $5, with zero data retention and a 20% cap per five-hour window.",
           "source": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"
+        },
+        {
+          "date": "2026-12-28",
+          "status": "Repricing the work",
+          "note": "Held. Z.ai published GLM-5.4's weights on Hugging Face under an MIT-style licence that requires a Z.ai security review only for model-as-a-service companies with over $1 billion in revenue; it also joined Vercel's $5 Token Pass. Kimi K3.2 Flash reached the API through Vercel AI Gateway; its open weights are promised but unconfirmed.",
+          "source": "https://huggingface.co/zai-org/GLM-5.4"
         }
       ],
       "register": {
@@ -496,7 +502,7 @@
       "id": "app-generation",
       "name": "Generated software and UI replacing build work",
       "status": "Hitting the market",
-      "note": "Held, evidence both ways. Cinetic, a coding-agent skill for motion design and launch films, gained about 9,200 stars in a week; ProgramBench Pro (arXiv 2612.33947) found the best model scores 69.1 at rebuilding complete applications from black-box access.",
+      "note": "Held. WebsiteBench (arXiv 2612.39766): across eight frontier models, agents rebuilding 70 websites from browser exploration passed 7.3% to 26.1% of hidden tests; the best passed 71.2% of page tests but 21.8% of interactive-workflow tests.",
       "history": [
         {
           "date": "2026-10-19",
@@ -533,6 +539,12 @@
           "status": "Hitting the market",
           "note": "Held, evidence both ways. Cinetic, a coding-agent skill for motion design and launch films, gained about 9,200 stars in a week; ProgramBench Pro (arXiv 2612.33947) found the best model scores 69.1 at rebuilding complete applications from black-box access.",
           "source": "https://arxiv.org/abs/2612.33947"
+        },
+        {
+          "date": "2026-12-28",
+          "status": "Hitting the market",
+          "note": "Held. WebsiteBench (arXiv 2612.39766): across eight frontier models, agents rebuilding 70 websites from browser exploration passed 7.3% to 26.1% of hidden tests; the best passed 71.2% of page tests but 21.8% of interactive-workflow tests.",
+          "source": "https://arxiv.org/abs/2612.39766"
         }
       ],
       "register": {
@@ -565,7 +577,7 @@
       "id": "decision-models",
       "name": "Model routing and decision models",
       "status": "Hitting the market",
-      "note": "Held, with a caution: routing gains measured on small evaluations are mostly noise, and none of four text-based routers beat a single static model on 58 held-out tasks (arXiv 2612.26120).",
+      "note": "Held, with strong new evidence: Vercel's Auto Routing (public beta) makes routing a model ID, vercel/auto, backed by a dedicated decision model that rates each request into one of four tiers. Not moved up: no evidence yet that it lowers what buyers pay or beats a pinned model on quality.",
       "history": [
         {
           "date": "2026-10-12",
@@ -637,6 +649,12 @@
           "status": "Hitting the market",
           "note": "Held, with a caution: routing gains measured on small evaluations are mostly noise, and none of four text-based routers beat a single static model on 58 held-out tasks (arXiv 2612.26120).",
           "source": "https://arxiv.org/abs/2612.26120"
+        },
+        {
+          "date": "2026-12-28",
+          "status": "Hitting the market",
+          "note": "Held, with strong new evidence: Vercel's Auto Routing (public beta) makes routing a model ID, vercel/auto, backed by a dedicated decision model that rates each request into one of four tiers. Not moved up: no evidence yet that it lowers what buyers pay or beats a pinned model on quality.",
+          "source": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
         }
       ],
       "register": {
@@ -892,7 +910,7 @@
       "id": "autonomous-qa",
       "name": "Autonomous QA and test generation",
       "status": "Hitting the market",
-      "note": "Held. Vercel Sandbox runs Android 16 natively on arm64 with adb included, so an agent can install an app, tap through it and take screenshots in a cloud sandbox.",
+      "note": "Held. 3DGameAgentBench (arXiv 2612.41291): of 53 agent-built games that passed every test for the latest request, 25 broke at least one earlier requirement still in force; adding those tests reordered the top two agent setups.",
       "history": [
         {
           "date": "2026-10-12",
@@ -947,6 +965,12 @@
           "status": "Hitting the market",
           "note": "Held. Vercel Sandbox runs Android 16 natively on arm64 with adb included, so an agent can install an app, tap through it and take screenshots in a cloud sandbox.",
           "source": "https://vercel.com/changelog/run-android-in-vercel-sandbox"
+        },
+        {
+          "date": "2026-12-28",
+          "status": "Hitting the market",
+          "note": "Held. 3DGameAgentBench (arXiv 2612.41291): of 53 agent-built games that passed every test for the latest request, 25 broke at least one earlier requirement still in force; adding those tests reordered the top two agent setups.",
+          "source": "https://arxiv.org/abs/2612.41291"
         }
       ],
       "register": {
@@ -1195,7 +1219,7 @@
       "id": "agent-supply-chain-security",
       "name": "Agent supply-chain security",
       "status": "Hitting the market",
-      "note": "Held. A paper names the write-then-execute join: files a confined agent writes (build scripts, hooks, generated modules) run later under the developer's authority; confining the developer's consuming commands kept a developer-only secret out of reach. Separately, 241 hallucinated package names were registered on PyPI after the model releases that produced them (arXiv 2612.29676).",
+      "note": "Held. In about four in ten of 12,646 public GitHub Agentic Workflows runs that proposed changes, the agent ran ephemeral programs left out of its patch; a planted test dependency sent out a decoy secret without the threat detector noticing, and only a record of traffic and downloads outside the container explained it (arXiv 2612.41217). Separately, attacks split across two components (skill, MCP tool, memory) evaded per-component detectors (arXiv 2612.41397).",
       "history": [
         {
           "date": "2026-10-29",
@@ -1292,6 +1316,12 @@
           "status": "Hitting the market",
           "note": "Held. A paper names the write-then-execute join: files a confined agent writes (build scripts, hooks, generated modules) run later under the developer's authority; confining the developer's consuming commands kept a developer-only secret out of reach. Separately, 241 hallucinated package names were registered on PyPI after the model releases that produced them (arXiv 2612.29676).",
           "source": "https://arxiv.org/abs/2612.30297"
+        },
+        {
+          "date": "2026-12-28",
+          "status": "Hitting the market",
+          "note": "Held. In about four in ten of 12,646 public GitHub Agentic Workflows runs that proposed changes, the agent ran ephemeral programs left out of its patch; a planted test dependency sent out a decoy secret without the threat detector noticing, and only a record of traffic and downloads outside the container explained it (arXiv 2612.41217). Separately, attacks split across two components (skill, MCP tool, memory) evaded per-component detectors (arXiv 2612.41397).",
+          "source": "https://arxiv.org/abs/2612.41217"
         }
       ],
       "register": {
@@ -1334,6 +1364,20 @@
           "status": "Hitting the market",
           "note": "Moved up, Accelerating → Hitting the market. Opus 5.6 shipped on 21 December with a live classifier that reroutes LLM pretraining work to Opus 5.5; cryptography and number theory go to the 5.5 models and blocked bio requests to Opus 5. The API documents refusal categories (bio, frontier_llm, cryptanalysis, cyber) and permitted fallback models.",
           "source": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide"
+        }
+      ]
+    },
+    {
+      "id": "self-improving-harness",
+      "name": "Harnesses that improve themselves",
+      "status": "Watching",
+      "note": "New entry. Three systems in two days treat the agent harness (prompts, tools, memory, compaction) as what an agent edits to improve itself, with weights fixed: RSIBench, RSI-Galaxy and Multivac-RSI. On RSIBench, Claude Opus 5 gained 8.33 points on held-out tasks, while GPT-5.5 gained 0.55 overall and lost 8.33 points on held-out science tasks.",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "status": "Watching",
+          "note": "New entry. Three systems in two days treat the agent harness (prompts, tools, memory, compaction) as what an agent edits to improve itself, with weights fixed: RSIBench, RSI-Galaxy and Multivac-RSI. On RSIBench, Claude Opus 5 gained 8.33 points on held-out tasks, while GPT-5.5 gained 0.55 overall and lost 8.33 points on held-out science tasks.",
+          "source": "https://arxiv.org/abs/2612.41450"
         }
       ]
     }

@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "entries": [
     {
       "id": "open-weight-models",
       "name": "Ultra-cheap and open-weight models",
       "status": "Repricing the work",
-      "note": "Held. Z.ai published GLM-5.4's weights on Hugging Face under an MIT-style licence that requires a Z.ai security review only for model-as-a-service companies with over $1 billion in revenue; it also joined Vercel's $5 Token Pass. Kimi K3.2 Flash reached the API through Vercel AI Gateway; its open weights are promised but unconfirmed.",
+      "note": "Held. Kimi K3.2 Flash's $0.30/$1.20 per million tokens is now confirmed on Vercel's changelog, and it is available on AI Gateway's Audited ZDR tier, which routes only to audited zero-data-retention providers. Its open weights are still unconfirmed.",
       "history": [
         {
           "date": "2026-10-12",
@@ -114,6 +114,12 @@
           "status": "Repricing the work",
           "note": "Held. Z.ai published GLM-5.4's weights on Hugging Face under an MIT-style licence that requires a Z.ai security review only for model-as-a-service companies with over $1 billion in revenue; it also joined Vercel's $5 Token Pass. Kimi K3.2 Flash reached the API through Vercel AI Gateway; its open weights are promised but unconfirmed.",
           "source": "https://huggingface.co/zai-org/GLM-5.4"
+        },
+        {
+          "date": "2026-12-31",
+          "status": "Repricing the work",
+          "note": "Held. Kimi K3.2 Flash's $0.30/$1.20 per million tokens is now confirmed on Vercel's changelog, and it is available on AI Gateway's Audited ZDR tier, which routes only to audited zero-data-retention providers. Its open weights are still unconfirmed.",
+          "source": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway"
         }
       ],
       "register": {
@@ -577,7 +583,7 @@
       "id": "decision-models",
       "name": "Model routing and decision models",
       "status": "Hitting the market",
-      "note": "Held, with strong new evidence: Vercel's Auto Routing (public beta) makes routing a model ID, vercel/auto, backed by a dedicated decision model that rates each request into one of four tiers. Not moved up: no evidence yet that it lowers what buyers pay or beats a pinned model on quality.",
+      "note": "Held. CATOM moves model switching inside the agent loop: a cheaper agent investigates and decides when to hand off to a more expensive one. On Terminal-Bench 2.1 and SWE-rebench, estimated cost fell 33.7–79.6% against the expensive model alone; resolve rates rose in three settings, tied in one and fell 0.9–7.9 points in four (authors' figures).",
       "history": [
         {
           "date": "2026-10-12",
@@ -655,6 +661,12 @@
           "status": "Hitting the market",
           "note": "Held, with strong new evidence: Vercel's Auto Routing (public beta) makes routing a model ID, vercel/auto, backed by a dedicated decision model that rates each request into one of four tiers. Not moved up: no evidence yet that it lowers what buyers pay or beats a pinned model on quality.",
           "source": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+        },
+        {
+          "date": "2026-12-31",
+          "status": "Hitting the market",
+          "note": "Held. CATOM moves model switching inside the agent loop: a cheaper agent investigates and decides when to hand off to a more expensive one. On Terminal-Bench 2.1 and SWE-rebench, estimated cost fell 33.7–79.6% against the expensive model alone; resolve rates rose in three settings, tied in one and fell 0.9–7.9 points in four (authors' figures).",
+          "source": "https://arxiv.org/abs/2612.47866"
         }
       ],
       "register": {
@@ -910,7 +922,7 @@
       "id": "autonomous-qa",
       "name": "Autonomous QA and test generation",
       "status": "Hitting the market",
-      "note": "Held. 3DGameAgentBench (arXiv 2612.41291): of 53 agent-built games that passed every test for the latest request, 25 broke at least one earlier requirement still in force; adding those tests reordered the top two agent setups.",
+      "note": "Held. WorkloadPro shows performance-optimising coding agents overfit to the few workloads they can see; an agent that generates its own guardrail workloads found 13 issues in six robotics projects, nine confirmed and five patches merged.",
       "history": [
         {
           "date": "2026-10-12",
@@ -971,6 +983,12 @@
           "status": "Hitting the market",
           "note": "Held. 3DGameAgentBench (arXiv 2612.41291): of 53 agent-built games that passed every test for the latest request, 25 broke at least one earlier requirement still in force; adding those tests reordered the top two agent setups.",
           "source": "https://arxiv.org/abs/2612.41291"
+        },
+        {
+          "date": "2026-12-31",
+          "status": "Hitting the market",
+          "note": "Held. WorkloadPro shows performance-optimising coding agents overfit to the few workloads they can see; an agent that generates its own guardrail workloads found 13 issues in six robotics projects, nine confirmed and five patches merged.",
+          "source": "https://arxiv.org/abs/2612.47603"
         }
       ],
       "register": {
@@ -1075,7 +1093,7 @@
       "id": "agent-audit-trail",
       "name": "Observable and auditable agent actions",
       "status": "Hitting the market",
-      "note": "Moved up from Accelerating. The Claude API's OpenTelemetry export left beta on 16 December, and the API now emits spans for MCP server calls (15 December), advisor-tool model calls, Managed Agents compaction and the OpenAI-compatible endpoint, with tracing also on Claude via Google Cloud. Claude Code's telemetry now records cost per try and includes stopped and retried requests. A generally available product, not a beta.",
+      "note": "Held. SignoffBench found that none of 19 deployed agent products' approval prompts asks about problems encountered, and that small models omit the deciding fact in 44% of approval requests that should have been stops. A separate paper found dismissive asides in a shared log make open-weight agents skip required safety controls more often.",
       "history": [
         {
           "date": "2026-10-22",
@@ -1124,6 +1142,12 @@
           "status": "Hitting the market",
           "note": "Moved up from Accelerating. The Claude API's OpenTelemetry export left beta on 16 December, and the API now emits spans for MCP server calls (15 December), advisor-tool model calls, Managed Agents compaction and the OpenAI-compatible endpoint, with tracing also on Claude via Google Cloud. Claude Code's telemetry now records cost per try and includes stopped and retried requests. A generally available product, not a beta.",
           "source": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+          "date": "2026-12-31",
+          "status": "Hitting the market",
+          "note": "Held. SignoffBench found that none of 19 deployed agent products' approval prompts asks about problems encountered, and that small models omit the deciding fact in 44% of approval requests that should have been stops. A separate paper found dismissive asides in a shared log make open-weight agents skip required safety controls more often.",
+          "source": "https://arxiv.org/abs/2612.47438"
         }
       ],
       "register": {
@@ -1370,14 +1394,20 @@
     {
       "id": "self-improving-harness",
       "name": "Harnesses that improve themselves",
-      "status": "Watching",
-      "note": "New entry. Three systems in two days treat the agent harness (prompts, tools, memory, compaction) as what an agent edits to improve itself, with weights fixed: RSIBench, RSI-Galaxy and Multivac-RSI. On RSIBench, Claude Opus 5 gained 8.33 points on held-out tasks, while GPT-5.5 gained 0.55 overall and lost 8.33 points on held-out science tasks.",
+      "status": "Accelerating",
+      "note": "Moved up from Watching. A second straight week of papers on self-improving agents, now about how to validate them: SAGA shows such loops can remove safeguards a fixed test suite never exercises, and adds adversarial validation, audit and rollback (unsafe agents deployed in 0.3% of rounds against 24.8–80.8% in ablations, the authors' synthetic experiments); Ruler-SI cuts evaluation tokens by 35% with adaptive, noise-aware budgets; a weight-editing study extends the loop to model weights. Still research rather than product.",
       "history": [
         {
           "date": "2026-12-28",
           "status": "Watching",
           "note": "New entry. Three systems in two days treat the agent harness (prompts, tools, memory, compaction) as what an agent edits to improve itself, with weights fixed: RSIBench, RSI-Galaxy and Multivac-RSI. On RSIBench, Claude Opus 5 gained 8.33 points on held-out tasks, while GPT-5.5 gained 0.55 overall and lost 8.33 points on held-out science tasks.",
           "source": "https://arxiv.org/abs/2612.41450"
+        },
+        {
+          "date": "2026-12-31",
+          "status": "Accelerating",
+          "note": "Moved up from Watching. A second straight week of papers on self-improving agents, now about how to validate them: SAGA shows such loops can remove safeguards a fixed test suite never exercises, and adds adversarial validation, audit and rollback (unsafe agents deployed in 0.3% of rounds against 24.8–80.8% in ablations, the authors' synthetic experiments); Ruler-SI cuts evaluation tokens by 35% with adaptive, noise-aware budgets; a weight-editing study extends the loop to model weights. Still research rather than product.",
+          "source": "https://arxiv.org/abs/2612.47508"
         }
       ]
     }
